@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ ಚರಿತ್ರೆ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Kannada:wght@400;600;700&family=Noto+Sans+Kannada:wght@300;400;600&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #FF6B1A;
+    --deep-saffron: #E85D04;
+    --gold: #FFB703;
+    --dark-gold: #C9820A;
+    --crimson: #8B0000;
+    --maroon: #5C1010;
+    --parchment: #FDF6E3;
+    --warm-cream: #F9EDD5;
+    --dark-brown: #2C1A0E;
+    --mid-brown: #5A3825;
+    --light-brown: #A0724A;
+    --off-white: #FAF7F2;
+    --text-dark: #1A0E06;
+    --shadow: rgba(44,26,14,0.35);
+    --page-shadow: rgba(0,0,0,0.5);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Serif Kannada', serif;
+    background: var(--dark-brown);
+    color: var(--text-dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ─── BACKGROUND TEXTURE ─── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(255,107,26,0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 80%, rgba(139,0,0,0.10) 0%, transparent 50%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23a0724a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ─── TOP HEADER ─── */
+  header {
+    position: relative;
+    z-index: 100;
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--crimson) 40%, #6B0E0E 100%);
+    border-bottom: 3px solid var(--gold);
+    box-shadow: 0 4px 20px var(--shadow);
+    padding: 0;
+  }
+
+  .header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    gap: 20px;
+  }
+
+  .logo-block {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .om-symbol {
+    font-size: 52px;
+    color: var(--gold);
+    text-shadow: 0 0 20px rgba(255,183,3,0.5);
+    line-height: 1;
+    filter: drop-shadow(0 2px 6px rgba(255,183,3,0.4));
+  }
+
+  .title-block h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+  }
+
+  .title-block h2 {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--parchment);
+    line-height: 1.2;
+  }
+
+  .title-block p {
+    font-size: 13px;
+    color: rgba(253,246,227,0.65);
+    margin-top: 4px;
+    font-family: 'Noto Sans Kannada', sans-serif;
+  }
+
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn-header {
+    background: rgba(255,183,3,0.15);
+    border: 1px solid rgba(255,183,3,0.4);
+    color: var(--gold);
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Noto Sans Kannada', sans-serif;
+    font-size: 13px;
+    transition: all 0.2s;
+  }
+
+  .btn-header:hover {
+    background: rgba(255,183,3,0.3);
+    border-color: var(--gold);
+  }
+
+  .font-size-ctrl {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .font-size-ctrl button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,183,3,0.4);
+    background: rgba(255,183,3,0.1);
+    color: var(--gold);
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;align-items:center;justify-content:center;
+    transition: all 0.2s;
+  }
+
+  .font-size-ctrl button:hover {
+    background: rgba(255,183,3,0.3);
+  }
+
+  /* ─── LAYOUT ─── */
+  .app-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    height: calc(100vh - 96px);
+  }
+
+  /* ─── SIDEBAR ─── */
+  .sidebar {
+    width: 300px;
+    min-width: 300px;
+    background: linear-gradient(180deg, #1A0A04 0%, #2C1A0E 100%);
+    border-right: 2px solid rgba(160,114,74,0.3);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: width 0.3s, min-width 0.3s;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.4);
+  }
+
+  .sidebar.collapsed {
+    width: 0;
+    min-width: 0;
+  }
+
+  .sidebar-header {
+    padding: 18px 16px 12px;
+    border-bottom: 1px solid rgba(160,114,74,0.3);
+    background: rgba(255,183,3,0.05);
+  }
+
+  .sidebar-header h3 {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .search-box {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(160,114,74,0.4);
+    background: rgba(255,255,255,0.05);
+    color: var(--parchment);
+    font-family: 'Noto Sans Kannada', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .search-box:focus {
+    border-color: var(--gold);
+  }
+
+  .search-box::placeholder {
+    color: rgba(253,246,227,0.4);
+  }
+
+  .chapters-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+  }
+
+  .chapters-list::-webkit-scrollbar { width: 4px; }
+  .chapters-list::-webkit-scrollbar-track { background: transparent; }
+  .chapters-list::-webkit-scrollbar-thumb { background: rgba(160,114,74,0.4); border-radius: 2px; }
+
+  .chapter-item {
+    padding: 10px 16px;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    transition: all 0.2s;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .chapter-item:hover {
+    background: rgba(255,183,3,0.08);
+    border-left-color: rgba(255,183,3,0.5);
+  }
+
+  .chapter-item.active {
+    background: rgba(255,183,3,0.15);
+    border-left-color: var(--gold);
+  }
+
+  .chapter-num {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 10px;
+    color: var(--saffron);
+    min-width: 26px;
+    margin-top: 2px;
+    opacity: 0.8;
+  }
+
+  .chapter-title-sidebar {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 13px;
+    color: var(--warm-cream);
+    line-height: 1.4;
+  }
+
+  .chapter-item.active .chapter-title-sidebar {
+    color: var(--gold);
+  }
+
+  .chapter-item.hidden { display: none; }
+
+  /* ─── MAIN CONTENT ─── */
+  .main-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #1C0E06;
+  }
+
+  /* ─── BOOK NAV BAR ─── */
+  .book-nav {
+    background: rgba(26,14,6,0.95);
+    border-bottom: 1px solid rgba(160,114,74,0.25);
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    backdrop-filter: blur(8px);
+  }
+
+  .nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 20px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,183,3,0.4);
+    background: rgba(255,183,3,0.08);
+    color: var(--gold);
+    cursor: pointer;
+    font-family: 'Noto Sans Kannada', sans-serif;
+    font-size: 13px;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+
+  .nav-btn:hover:not(:disabled) {
+    background: rgba(255,183,3,0.2);
+    border-color: var(--gold);
+    transform: translateY(-1px);
+  }
+
+  .nav-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+
+  .chapter-indicator {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .chapter-indicator-title {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gold);
+    text-align: center;
+  }
+
+  .chapter-progress {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 11px;
+    color: rgba(255,183,3,0.6);
+    white-space: nowrap;
+  }
+
+  /* ─── BOOK VIEWER ─── */
+  .book-viewer {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 32px 24px;
+    scroll-behavior: smooth;
+  }
+
+  .book-viewer::-webkit-scrollbar { width: 6px; }
+  .book-viewer::-webkit-scrollbar-track { background: rgba(0,0,0,0.2); }
+  .book-viewer::-webkit-scrollbar-thumb { background: rgba(160,114,74,0.5); border-radius: 3px; }
+
+  /* ─── PAGE DESIGN ─── */
+  .book-page {
+    max-width: 820px;
+    margin: 0 auto 48px;
+    background: var(--parchment);
+    border-radius: 4px 12px 12px 4px;
+    box-shadow:
+      -8px 0 0 rgba(160,114,74,0.3),
+      8px 0 30px var(--page-shadow),
+      0 8px 40px rgba(0,0,0,0.5),
+      inset 0 0 100px rgba(253,237,213,0.2);
+    position: relative;
+    overflow: hidden;
+    display: none;
+    animation: pageFlip 0.4s ease;
+  }
+
+  .book-page.active { display: block; }
+
+  @keyframes pageFlip {
+    from { opacity: 0; transform: perspective(800px) rotateY(-8deg); }
+    to { opacity: 1; transform: perspective(800px) rotateY(0deg); }
+  }
+
+  /* Page spine */
+  .book-page::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 24px;
+    background: linear-gradient(90deg, rgba(160,114,74,0.25) 0%, rgba(253,246,227,0) 100%);
+    border-right: 1px solid rgba(160,114,74,0.2);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  /* Page corner fold */
+  .book-page::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, transparent 50%, rgba(160,114,74,0.15) 50%);
+    pointer-events: none;
+  }
+
+  /* ─── PAGE COVER (chapter 0) ─── */
+  .cover-page {
+    background: linear-gradient(160deg, var(--maroon) 0%, #3D0000 50%, #1A0000 100%);
+    padding: 60px 48px;
+    text-align: center;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover-page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23FFB703' stroke-opacity='0.07' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='50'/%3E%3Ccircle cx='60' cy='60' r='40'/%3E%3Ccircle cx='60' cy='60' r='30'/%3E%3Cpath d='M10,60 L110,60 M60,10 L60,110'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 120px;
+    pointer-events: none;
+    opacity: 0.6;
+  }
+
+  .cover-om {
+    font-size: 80px;
+    color: var(--gold);
+    text-shadow: 0 0 40px rgba(255,183,3,0.6);
+    position: relative;
+  }
+
+  .cover-subtitle {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 13px;
+    color: rgba(255,183,3,0.7);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+  }
+
+  .cover-title-kn {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--gold);
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    line-height: 1.3;
+  }
+
+  .cover-divider {
+    width: 200px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 8px auto;
+  }
+
+  .cover-info {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 18px;
+    color: rgba(253,246,227,0.75);
+    line-height: 1.8;
+  }
+
+  .cover-dates {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 13px;
+    color: var(--saffron);
+    letter-spacing: 2px;
+  }
+
+  .cover-lotus {
+    font-size: 36px;
+    opacity: 0.6;
+  }
+
+  /* ─── CHAPTER PAGE HEADER ─── */
+  .page-inner {
+    padding: 40px 48px 40px 56px;
+  }
+
+  .chapter-header {
+    text-align: center;
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+    border-bottom: 2px solid rgba(139,0,0,0.2);
+    position: relative;
+  }
+
+  .chapter-header::after {
+    content: '❋';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--parchment);
+    padding: 0 10px;
+    color: var(--crimson);
+    font-size: 16px;
+  }
+
+  .chapter-label {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 11px;
+    color: var(--saffron);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .chapter-title-main {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--crimson);
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+
+  .chapter-title-en {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 13px;
+    color: var(--light-brown);
+    letter-spacing: 1px;
+  }
+
+  /* ─── BODY TEXT ─── */
+  .chapter-body {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: var(--body-fs, 17px);
+    line-height: 2;
+    color: var(--text-dark);
+  }
+
+  .chapter-body p {
+    margin-bottom: 18px;
+    text-align: justify;
+    text-indent: 2em;
+  }
+
+  .chapter-body p:first-child::first-letter {
+    font-size: 4em;
+    font-weight: 700;
+    color: var(--crimson);
+    float: left;
+    line-height: 0.75;
+    margin: 6px 8px 0 0;
+    font-family: 'Noto Serif Kannada', serif;
+  }
+
+  .shloka {
+    background: rgba(139,0,0,0.04);
+    border-left: 3px solid var(--crimson);
+    border-radius: 0 6px 6px 0;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-style: italic;
+    color: var(--maroon);
+    font-size: calc(var(--body-fs, 17px) * 0.95);
+    line-height: 2;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, rgba(255,107,26,0.06), rgba(139,0,0,0.04));
+    border: 1px solid rgba(139,0,0,0.15);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-weight: 600;
+    color: var(--maroon);
+  }
+
+  /* ─── PAGE FOOTER ─── */
+  .page-footer {
+    padding: 12px 48px 20px 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid rgba(139,0,0,0.15);
+  }
+
+  .page-footer-left, .page-footer-right {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 10px;
+    color: rgba(139,0,0,0.4);
+    letter-spacing: 1px;
+  }
+
+  .page-footer-center {
+    font-family: 'Noto Serif Kannada', serif;
+    font-size: 12px;
+    color: rgba(139,0,0,0.35);
+  }
+
+  /* ─── TOGGLE SIDEBAR BTN ─── */
+  .toggle-sidebar-btn {
+    position: fixed;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 200;
+    background: var(--crimson);
+    color: var(--gold);
+    border: none;
+    width: 22px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 0 6px 6px 0;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    writing-mode: vertical-rl;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+  }
+
+  .toggle-sidebar-btn:hover {
+    width: 28px;
+    background: var(--maroon);
+  }
+
+  /* ─── PROGRESS BAR ─── */
+  .progress-bar-track {
+    height: 3px;
+    background: rgba(160,114,74,0.2);
+    position: relative;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--crimson), var(--saffron), var(--gold));
+    transition: width 0.4s ease;
+  }
+
+  /* ─── TOAST ─── */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--maroon);
+    color: var(--gold);
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 1px solid var(--gold);
+    font-family: 'Noto Sans Kannada', sans-serif;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 999;
+  }
+
+  .toast.show { opacity: 1; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .sidebar { width: 260px; min-width: 260px; }
+    .header-inner { padding: 12px 16px; }
+    .title-block h2 { font-size: 22px; }
+    .page-inner { padding: 28px 28px 28px 36px; }
+  }
+
+  @media (max-width: 640px) {
+    .sidebar { position: fixed; z-index: 150; height: calc(100vh - 96px); top: 96px; }
+    .title-block h1 { display: none; }
+    .title-block h2 { font-size: 18px; }
+    .om-symbol { font-size: 36px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo-block">
+      <div class="om-symbol">ॐ</div>
+      <div class="title-block">
+        <h1>Siddharooda Swamy Charitra</h1>
+        <h2>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ ಚರಿತ್ರೆ</h2>
+        <p>ಸಂಪೂರ್ಣ ಜೀವನ ಚರಿತ್ರೆ • ೫೬ ಅಧ್ಯಾಯಗಳು</p>
+      </div>
+    </div>
+    <div class="header-controls">
+      <div class="font-size-ctrl">
+        <button onclick="changeFontSize(-1)" title="Decrease font">A−</button>
+        <button onclick="changeFontSize(1)" title="Increase font">A+</button>
+      </div>
+      <button class="btn-header" onclick="toggleSidebar()">☰ ಅಧ್ಯಾಯಗಳು</button>
+    </div>
+  </div>
+  <div class="progress-bar-track">
+    <div class="progress-bar-fill" id="progressFill" style="width:0%"></div>
+  </div>
+</header>
+
+<div class="app-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h3>📖 ಅಧ್ಯಾಯ ಸೂಚಿ</h3>
+      <input type="text" class="search-box" placeholder="ಹುಡುಕಿ..." id="searchInput" oninput="filterChapters(this.value)">
+    </div>
+    <div class="chapters-list" id="chaptersList">
+      <!-- Populated by JS -->
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="main-area">
+    <div class="book-nav">
+      <button class="nav-btn" id="prevBtn" onclick="navigate(-1)" disabled>◀ ಹಿಂದಿನ</button>
+      <div class="chapter-indicator">
+        <div class="chapter-indicator-title" id="currentChapterTitle">ಮುಖಪುಟ</div>
+        <div class="chapter-progress" id="chapterProgress">0 / 56</div>
+      </div>
+      <button class="nav-btn" id="nextBtn" onclick="navigate(1)">ಮುಂದಿನ ▶</button>
+    </div>
+
+    <div class="book-viewer" id="bookViewer">
+      <!-- Pages rendered by JS -->
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ─── CHAPTER DATA ───────────────────────────────────────────────
+const chapters = [
+  {
+    num: 0,
+    title: "ಮುಖಪುಟ",
+    titleEn: "Cover",
+    isCover: true
+  },
+  {
+    num: 1,
+    title: "ಅವತಾರ ಮಹಿಮೆ ಮತ್ತು ಜನನ",
+    titleEn: "Divine Birth and Avatar",
+    content: `<p>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಕ್ರಿ.ಶ. ೧೮೩೬ ರ ಮಾರ್ಚ್ ೨೬ ರಂದು, ಚೈತ್ರ ಶುದ್ಧ ನವಮಿ ತಿಥಿಯ ಶುಭ ದಿನದಂದು ಬಿದರ್ ಜಿಲ್ಲೆಯ ಬಾಳ್ಕಿ ತಾಲೂಕಿನ ಚಲಕಾಪುರ ಎಂಬ ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು. ಅವರ ತಂದೆ ಗೌಶಂತಪ್ಪ ಮತ್ತು ತಾಯಿ ದೇವಮಲ್ಲಮ್ಮ ಅವರು ಲಿಂಗಾಯತ ಬಣಜಿಗ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿದ ಧರ್ಮನಿಷ್ಠ ದಂಪತಿಗಳಾಗಿದ್ದರು.</p>
+    <p>ಆ ದಿನ ಶ್ರೀ ರಾಮನವಮಿಯ ಪವಿತ್ರ ದಿನವಾಗಿತ್ತು. ಗೋಧೂಳಿ ಲಗ್ನದಲ್ಲಿ ಜನಿಸಿದ ಈ ಬಾಲಕ ಭವಿಷ್ಯದಲ್ಲಿ ಮಹಾನ್ ಸಂತನಾಗಲಿದ್ದ ಎಂಬ ಸೂಚನೆಗಳು ಜನ್ಮ ಸಮಯದಿಂದಲೇ ಕಾಣಿಸಿಕೊಂಡವು. ಬಾಲ್ಯದಲ್ಲಿಯೇ ಅವರು ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಬುದ್ಧತೆಯ ಲಕ್ಷಣಗಳನ್ನು ತೋರಿಸಿದರು.</p>
+    <div class="shloka">ಸದ್ಗುರು ಸಿದ್ಧರೂಢ ಮಹಾರಾಜ್ ಕಿ ಜಯ!<br>ಶಿವಯೋಗಿ ಸಿದ್ಧರೂಢ ಮಹಾರಾಜ್ ಕಿ ಜಯ!</div>
+    <p>ಜನ್ಮದಿಂದಲೇ ಮಗುವು ಅಸಾಧಾರಣ ಪ್ರತಿಭೆಯನ್ನು ಹೊಂದಿತ್ತು. ಮನೆಯ ಮಂದಿ ಅವನಿಗೆ ಮುದ್ದಾದ ಹೆಸರಿಟ್ಟರು. ಗ್ರಾಮಸ್ಥರು ಈ ಮಗುವನ್ನು ನೋಡಿ ಮಂತ್ರಮುಗ್ಧರಾದರು. ಆ ಬಾಲಕನ ಕಣ್ಣಿನಲ್ಲಿ ಒಂದು ವಿಶಿಷ್ಟ ಪ್ರಭೆ ಇತ್ತು, ಮುಖದಲ್ಲಿ ದಿವ್ಯ ತೇಜಸ್ಸು ಹೊಳೆಯುತ್ತಿತ್ತು.</p>
+    <p>ಶಿವಾಯೋಗಿ ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳ ಪುನರ್ಜನ್ಮ ಎಂದು ಭಕ್ತರು ನಂಬಿದರು. ಈ ನಂಬಿಕೆ ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಅಸಾಧಾರಣ ಜೀವನದಿಂದ ದೃಢಪಟ್ಟಿತು. ಅವರು ಶಿವ ಸ್ವರೂಪ ಎಂದು ಭಕ್ತರು ಪರಿಗಣಿಸಿದರು.</p>`
+  },
+  {
+    num: 2,
+    title: "ಬಾಲ್ಯ ಮತ್ತು ಗೃಹತ್ಯಾಗ",
+    titleEn: "Childhood and Renunciation",
+    content: `<p>ಸಿದ್ಧರೂಢರು ಬಾಲ್ಯದಿಂದಲೇ ವಿಶೇಷ ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರವೃತ್ತಿಯನ್ನು ಹೊಂದಿದ್ದರು. ಸಾಮಾನ್ಯ ಮಕ್ಕಳು ಆಟವಾಡುವಾಗ ಇವರು ಏಕಾಂತದಲ್ಲಿ ಧ್ಯಾನಸ್ಥರಾಗಿ ಕುಳಿತಿರುತ್ತಿದ್ದರು. ದೇವರ ಭಜನೆ, ಪೂಜೆ ಮತ್ತು ಸಂತರ ಕಥೆಗಳಲ್ಲಿ ಅವರಿಗೆ ಅಪಾರ ಆಸಕ್ತಿ ಇತ್ತು.</p>
+    <div class="highlight-box">ಸಾತ್ ವರ್ಷಕ್ಕೆ ಮನೆ ತೊರೆದು ಗುರುವನ್ನು ಹುಡುಕಿ ಹೊರಟ ಬಾಲ ಸಿದ್ಧನ ಕಥೆ ಕರ್ನಾಟಕದ ಭಕ್ತ ಸಾಹಿತ್ಯದಲ್ಲಿ ಅಮರವಾಗಿದೆ.</div>
+    <p>ಸುಮಾರು ಏಳು ವರ್ಷದ ಎಳೆ ಪ್ರಾಯದಲ್ಲಿ ಒಂದು ದಿನ ಸಿದ್ಧರೂಢರು ಗೃಹ ತ್ಯಾಗ ಮಾಡಿದರು. ಆ ದಿನ ಊಟ ಮಾಡಿ ಎದ್ದಂತೆ ನಟಿಸಿ, ತಾಯಿಗೆ ಹೇಳದೆ ಮನೆಯ ಹಿಂಬಾಗಿಲಿನಿಂದ ಹೊರ ಹೋದರು. ತಾಯಿ ಮಗನನ್ನು ಹುಡುಕಿ ಅಳುತ್ತಾ ತಿರುಗಾಡಿದರು, ಆದರೆ ಬಾಲ ಸಿದ್ಧ ದಾರಿ ತಪ್ಪಿ ಹೋಗಿದ್ದ.</p>
+    <p>ಗ್ರಾಮ ಗ್ರಾಮ ಅಲೆದಾಡುತ್ತಾ ಗುರುವನ್ನು ಅರಸುತ್ತಾ ಹೊರಟ ಆ ಬಾಲಕ ಸಾಕಷ್ಟು ಕಷ್ಟ ನಷ್ಟಗಳನ್ನು ಅನುಭವಿಸಿದ. ಕೆಲವರು ಅವನನ್ನು ಹುಚ್ಚ ಎಂದು ನಕ್ಕರು, ಇನ್ನು ಕೆಲವರು ಆಶ್ರಯ ನೀಡಿದರು. ಆದರೆ ಆ ದೃಢ ಮನಸ್ಸಿನ ಬಾಲಕ ತನ್ನ ಗುರಿಯಿಂದ ವಿಚಲಿತನಾಗಲಿಲ್ಲ.</p>`
+  },
+  {
+    num: 3,
+    title: "ಗಜದಂಡ ಸ್ವಾಮಿಗಳ ಭೇಟಿ ಮತ್ತು ದೀಕ್ಷೆ",
+    titleEn: "Meeting Guru Gajadanda Swami",
+    content: `<p>ದೀರ್ಘ ಅಲೆದಾಟದ ನಂತರ ಬಾಲ ಸಿದ್ಧರೂಢರು ರಾಯಚೂರ್ ಜಿಲ್ಲೆಯ ಲಿಂಗಸ್ಗೂರ ತಾಲ್ಲೂಕಿನ ದೇವರ ಭೂಪೂರ (ಅಮರಗುಂಡ) ಎಂಬ ಸ್ಥಳಕ್ಕೆ ತಲುಪಿದರು. ಅಲ್ಲಿ ಶ್ರೀ ಗಜದಂಡ ಸ್ವಾಮಿಗಳ ಆಶ್ರಮ ಇತ್ತು.</p>
+    <div class="shloka">ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು ಗುರು ದೇವೋ ಮಹೇಶ್ವರ |<br>ಗುರು ಸಾಕ್ಷಾತ್ ಪರಬ್ರಹ್ಮ ತಸ್ಮೈ ಶ್ರೀ ಗುರವೇ ನಮಃ ||</div>
+    <p>ಗಜದಂಡ ಸ್ವಾಮಿಗಳು ಆ ಬಾಲಕನನ್ನು ನೋಡುತ್ತಲೇ ಅವನ ಆಧ್ಯಾತ್ಮಿಕ ಉನ್ನತಿಯನ್ನು ಗುರುತಿಸಿದರು. ಅವರು ಬಾಲಕನಿಗೆ ದೀಕ್ಷೆ ನೀಡಿ "ಪರಮ ಸಿದ್ಧರೂಢ ಭಾರತಿ" ಎಂಬ ನಾಮಕರಣ ಮಾಡಿದರು. "ಪರಮ" ಎಂದರೆ ಉಚ್ಚ ಪ್ರಜ್ಞೆ, "ಅರೂಢ" ಎಂದರೆ ಆಧ್ಯಾತ್ಮಿಕ ಉನ್ನತ ಸ್ಥಿತಿ.</p>
+    <p>ಆಶ್ರಮದಲ್ಲಿ ಸೇವೆ ಮಾಡುತ್ತಾ, ಗುರುಗಳ ಚರಣಸೇವೆಯಲ್ಲಿ ತೊಡಗಿ, ವೇದ-ಉಪನಿಷತ್ತುಗಳ ಅಧ್ಯಯನ ಮಾಡಿ ಸಿದ್ಧರೂಢರು ಜ್ಞಾನ ಸಂಪಾದಿಸಿದರು. ಗುರು-ಶಿಷ್ಯ ಸಂಬಂಧ ಅತ್ಯಂತ ಆಳ ಮತ್ತು ಪ್ರೀತಿಯಿಂದ ಕೂಡಿತ್ತು.</p>`
+  },
+  {
+    num: 4,
+    title: "ಗುರು ಸೇವೆ ಮತ್ತು ಜ್ಞಾನ ಸಾಧನೆ",
+    titleEn: "Guru Seva and Attainment of Knowledge",
+    content: `<p>ಸಿದ್ಧರೂಢರು ಆಶ್ರಮದಲ್ಲಿ ನಿರಂತರ ಗುರು ಸೇವೆ ಮಾಡಿದರು. ಪ್ರತಿದಿನ ಮುಂಜಾನೆ ಎದ್ದು ಆಶ್ರಮ ಶುಚಿಮಾಡುವುದು, ನೀರು ತರುವುದು, ಪೂಜೆಗೆ ಹೂವು ತರುವುದು, ಅಡಿಗೆ ಸಹಾಯ ಮಾಡುವುದು – ಎಲ್ಲ ಕಾರ್ಯಗಳನ್ನೂ ಪ್ರೀತಿಯಿಂದ ನಿರ್ವಹಿಸಿದರು.</p>
+    <div class="highlight-box">ಗುರು ಸೇವೆ ಎಂದರೆ ಕೇವಲ ಶಾರೀರಿಕ ಶ್ರಮವಲ್ಲ, ಅದು ಮನಸ್ಸಿನ ಶುದ್ಧೀಕರಣ – ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ಸಂದೇಶ.</div>
+    <p>ಅದ್ವೈತ ವೇದಾಂತ, ಶಿವಯೋಗ, ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳ ಕೈವಲ್ಯ ಪದ್ಧತಿ – ಇವು ಅವರ ಅಧ್ಯಯನದ ಮೂಲ ಆಧಾರಗಳಾಗಿದ್ದವು. ಗಜದಂಡ ಸ್ವಾಮಿಗಳ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಅವರು ಆಂತರಿಕ ಸಾಧನೆ ಮಾಡಿ ಆತ್ಮಜ್ಞಾನ ಪಡೆದರು.</p>
+    <p>ವರ್ಷಗಳ ಕಠೋರ ಸಾಧನೆ, ಧ್ಯಾನ, ಜಪ ಮತ್ತು ಗುರು ಸೇವೆಯ ನಂತರ ಸಿದ್ಧರೂಢರು ಜ್ಞಾನ ಸಿದ್ಧಿ ಹೊಂದಿದರು. ಗಜದಂಡ ಸ್ವಾಮಿಗಳು ತಮ್ಮ ಶಿಷ್ಯ ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರವಾಸಕ್ಕೆ ಸಿದ್ಧನಾಗಿದ್ದಾನೆ ಎಂದು ಗ್ರಹಿಸಿದರು.</p>`
+  },
+  {
+    num: 5,
+    title: "ಗುರು ಆಜ್ಞೆ ಮತ್ತು ದೇಶ ಪರ್ಯಟನ ಆರಂಭ",
+    titleEn: "Guru's Command and Beginning of Pilgrimage",
+    content: `<p>ಒಂದು ಶುಭ ದಿನ ಗಜದಂಡ ಸ್ವಾಮಿಗಳು ಸಿದ್ಧರೂಢರನ್ನು ಕರೆದು ಹೇಳಿದರು: "ನೀನು ಈಗ ಜ್ಞಾನ ಸಂಪನ್ನನಾಗಿರುವೆ. ದೇಶದಾದ್ಯಂತ ಅಲೆದಾಡಿ ಜನರ ಅಜ್ಞಾನ ಹೋಗಲಾಡಿಸು, ಮೋಕ್ಷ ಮಾರ್ಗ ತೋರಿಸು. ನಿನ್ನ ಸಂಪರ್ಕದಿಂದ ಸಾವಿರಾರು ಜನ ಉದ್ಧಾರವಾಗಲಿ."</p>
+    <div class="shloka">ಕಾಶ್ಮೀರದಿಂದ ಕನ್ಯಾಕುಮಾರಿ ತನಕ<br>ಸಿದ್ಧ ಚಾಲಿದ ಮಾರ್ಗ ಅದ್ವೈತ ಬೋಧನೆ ಸಾರ್ಥಕ</div>
+    <p>ಗುರು ಆಜ್ಞೆ ಪಡೆದ ಸಿದ್ಧರೂಢರು ದಂಡ ಕಮಂಡಲ ಹಿಡಿದು ಭಾರತ ಪರ್ಯಟನ ಆರಂಭಿಸಿದರು. ಉತ್ತರದಲ್ಲಿ ಕಾಶ್ಮೀರ, ಹಿಮಾಲಯ ತೀರ್ಥಕ್ಷೇತ್ರಗಳು, ಪೂರ್ವದಲ್ಲಿ ಒರಿಸ್ಸಾ, ಪಶ್ಚಿಮದಲ್ಲಿ ಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ದಕ್ಷಿಣದಲ್ಲಿ ಕನ್ಯಾಕುಮಾರಿ ತನಕ ಅವರು ತೀರ್ಥ ಯಾತ್ರೆ ಮಾಡಿದರು.</p>
+    <p>ಪ್ರತಿ ಊರಿನಲ್ಲೂ ಅವರು ಅಜ್ಞಾನ ಕಿತ್ತೆಸೆಯಲು, ಮೂಢನಂಬಿಕೆ ತೊಡೆಯಲು, ಜಾತಿ ಭೇದ ನಿವಾರಿಸಲು ಶ್ರಮಿಸಿದರು. ಎಲ್ಲರಿಗೂ ಆತ್ಮ ಜ್ಞಾನ ಬೋಧಿಸಿದರು.</p>`
+  },
+  {
+    num: 6,
+    title: "ಕಾಶ್ಮೀರ ಮತ್ತು ಹಿಮಾಲಯ ಯಾತ್ರೆ",
+    titleEn: "Pilgrimage to Kashmir and Himalayas",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಮೊದಲು ಉತ್ತರ ಭಾರತದ ಪವಿತ್ರ ಕ್ಷೇತ್ರಗಳಿಗೆ ಯಾತ್ರೆ ಹೊರಟರು. ಕಾಶಿ, ಪ್ರಯಾಗ, ವೃಂದಾವನ, ಹರಿದ್ವಾರ, ಋಷಿಕೇಶ ಮತ್ತು ಬದರಿನಾಥ ಯಾತ್ರೆ ಮಾಡಿದರು.</p>
+    <p>ಹಿಮಾಲಯದ ದುರ್ಗಮ ಪ್ರದೇಶಗಳಲ್ಲಿ ಒಬ್ಬರೇ ಧ್ಯಾನ ಮಾಡಿದರು. ಕಾಶ್ಮೀರದ ಅಮರನಾಥ ಗುಹೆ ದರ್ಶನ ಮಾಡಿದರು. ಟಿಬೆಟ್ ಮತ್ತು ನೇಪಾಳ ಕೂಡ ಭೇಟಿ ನೀಡಿ ಅಲ್ಲಿನ ಸಂತ-ಮಹಾತ್ಮರೊಂದಿಗೆ ಆಧ್ಯಾತ್ಮಿಕ ಚರ್ಚೆ ನಡೆಸಿದರು.</p>
+    <div class="highlight-box">ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೋಳಿಗೆ ಇಡೀ ಜಗತ್ತಿಗೆ ಹೋಳಿಗೆ ಎಂದು ಕನ್ನಡ ಗಾದೆ ಹೇಳುತ್ತದೆ: "ಸಿದ್ಧರೂಢರ ಜೋಳಿಗೆ ಜಗಕ್ಕೆಲ್ಲ ಹೋಳಿಗೆ"</div>
+    <p>ಯಾತ್ರೆಯ ಕಾಲದಲ್ಲಿ ಅವರು ಎಲ್ಲಾ ಜಾತಿ ಮತ ಧರ್ಮಗಳ ಜನರೊಂದಿಗೆ ಬೆರೆತರು. ಯಾರಿಗೂ ತಮ್ಮ ಜ್ಞಾನ ಬೋಧಿಸಲು ಹಿಂಜರಿಯಲಿಲ್ಲ. ಬ್ರಾಹ್ಮಣ, ಶೂದ್ರ, ಕ್ರಿಶ್ಚಿಯನ್, ಮುಸ್ಲಿಂ – ಎಲ್ಲರೂ ಅವರ ಬೋಧನೆಗೆ ಸಮಾನರು.</p>`
+  },
+  {
+    num: 7,
+    title: "ಜ್ಞಾನ ಬೋಧನೆ ಮತ್ತು ಅದ್ವೈತ ದರ್ಶನ",
+    titleEn: "Teachings of Advaita Vedanta",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಬೋಧನೆಯ ತಿರುಳು ಅದ್ವೈತ ವೇದಾಂತ. "ಆತ್ಮ ಮತ್ತು ಪರಮಾತ್ಮ ಒಂದೇ" ಎಂಬ ಅದ್ವೈತ ಸಿದ್ಧಾಂತ ಅವರ ಜೀವನ ತತ್ವ. ತನ್ನನ್ನು ತಾನು ತಿಳಿದರೆ ಮೋಕ್ಷ ಲಭ್ಯ ಎಂದು ಅವರು ಬೋಧಿಸಿದರು.</p>
+    <div class="shloka">ಸೋಹಂ ಶಿವೋಹಂ ಸಿದ್ಧೋಹಂ ಸಚ್ಚಿದಾನಂದ ರೂಪಿಣಂ |<br>ನಿತ್ಯಾನಂದ ಮಯಂ ಶಾಂತಂ ಶ್ರೀ ಸಿದ್ಧ ಗುರವೇ ನಮಃ ||</div>
+    <p>ಅವರ ಬೋಧನೆಗಳು ಸರಳ ಆದರೆ ಆಳವಾಗಿದ್ದವು. ಸಂಕೀರ್ಣ ವೇದಾಂತ ತತ್ವಗಳನ್ನು ಸಾಮಾನ್ಯ ಜನರಿಗೂ ಅರ್ಥವಾಗುವ ಭಾಷೆಯಲ್ಲಿ ವಿವರಿಸುತ್ತಿದ್ದರು. ಉದಾಹರಣೆ, ಕಥೆ ಮತ್ತು ಪ್ರಶ್ನೋತ್ತರ ಮೂಲಕ ಜ್ಞಾನ ಹಂಚಿದರು.</p>
+    <p>ದೇವರು ಒಬ್ಬನೇ, ಎಲ್ಲ ಧರ್ಮಗಳ ಸಾರ ಒಂದೇ, ಮೋಕ್ಷ ಎಲ್ಲರಿಗೂ ಸಾಧ್ಯ – ಇವು ಅವರ ಮೂಲ ಸಂದೇಶಗಳು. ಜಾತಿ ತಾರತಮ್ಯ, ಮೂಢ ನಂಬಿಕೆ ಮತ್ತು ಅಂಧ ಆಚರಣೆಗಳ ವಿರುದ್ಧ ಅವರು ದಿಟ್ಟವಾಗಿ ನಿಂತರು.</p>`
+  },
+  {
+    num: 8,
+    title: "ಜಾತಿ ಭೇದ ನಿರಾಕರಣ",
+    titleEn: "Rejection of Caste Discrimination",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಅತ್ಯಂತ ಮಹತ್ವದ ಕೊಡುಗೆ ಜಾತಿ ಭೇದ ನಿರಾಕರಣ. ಅವರ ಕಾಲದಲ್ಲಿ ಕಠೋರ ಜಾತಿ ವ್ಯವಸ್ಥೆ ಇತ್ತು. ಶೂದ್ರರಿಗೆ ದೇವಸ್ಥಾನ ಪ್ರವೇಶ ನಿಷೇಧ, ಬ್ರಾಹ್ಮಣರ ಏಕಸ್ವಾಮ್ಯ ಇತ್ಯಾದಿ ತಾರತಮ್ಯಗಳು ಚಾಲ್ತಿಯಲ್ಲಿದ್ದವು.</p>
+    <div class="highlight-box">ಮೋಕ್ಷ ಕೇವಲ ಬ್ರಾಹ್ಮಣರಿಗಲ್ಲ, ಎಲ್ಲರಿಗೂ ಸಮಾನ – ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಕ್ರಾಂತಿಕಾರಿ ನಿಲುವು.</div>
+    <p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಎಲ್ಲ ಜಾತಿ ಮತ ಪಂಥಗಳ ಜನರನ್ನು ಸಮಾನ ಗೌರವದಿಂದ ನಡೆಸಿಕೊಂಡರು. ಅವರ ಶಿಷ್ಯರಲ್ಲಿ ಬ್ರಾಹ್ಮಣ, ಲಿಂಗಾಯತ, ಕುರುಬ, ಮಾದಿಗ, ಹರಿಜನ – ಎಲ್ಲ ಜಾತಿಗಳ ಜನರಿದ್ದರು.</p>
+    <p>ಒಮ್ಮೆ ಸುಬ್ಬ ಶಾಸ್ತ್ರಿ ಎಂಬ ವಿದ್ವಾಂಸರು "ಕೇವಲ ಬ್ರಾಹ್ಮಣರಿಗೆ ಮಾತ್ರ ಮೋಕ್ಷ" ಎಂದು ವಾದಿಸಲು ಬಂದರು. ಸಿದ್ಧರೂಢರು ಶಾಸ್ತ್ರ ಪ್ರಮಾಣ ನೀಡಿ ಅವರ ವಾದ ಖಂಡಿಸಿದರು. ಜ್ಞಾನ ಮಾತ್ರ ಮೋಕ್ಷಕ್ಕೆ ಮಾರ್ಗ, ಜಾತಿಯಲ್ಲ ಎಂದು ಸಾಬೀತು ಮಾಡಿದರು.</p>`
+  },
+  {
+    num: 9,
+    title: "ಕ್ಷೇತ್ರ ಯಾತ್ರೆ – ದಕ್ಷಿಣ ಭಾರತ",
+    titleEn: "Pilgrimage - South India",
+    content: `<p>ಉತ್ತರ ಭಾರತ ಯಾತ್ರೆ ನಂತರ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ದಕ್ಷಿಣ ಭಾರತದ ಪವಿತ್ರ ಕ್ಷೇತ್ರಗಳನ್ನು ಸಂದರ್ಶಿಸಿದರು. ಶ್ರೀಶೈಲ, ತಿರುಪತಿ, ಮಧುರೈ, ಚಿದಂಬರಂ, ಕಾಂಚೀಪುರಂ, ಕನ್ಯಾಕುಮಾರಿ – ಎಲ್ಲ ಕ್ಷೇತ್ರಗಳಿಗೂ ಭೇಟಿ ನೀಡಿದರು.</p>
+    <p>ರಾಮೇಶ್ವರದಲ್ಲಿ ಅವರು ಧ್ಯಾನ ಮಾಡಿದರು. ಸ್ಥಳೀಯ ಜನರಿಗೆ ಜ್ಞಾನ ಬೋಧಿಸಿದರು. ಶ್ರೀಲಂಕಾ ಮತ್ತು ಶ್ರೀರಂಗಂ ಕೂಡ ಭೇಟಿ ನೀಡಿದರು. ಪ್ರತಿ ಕ್ಷೇತ್ರದಲ್ಲೂ ಸ್ಥಳೀಯ ಪಂಡಿತರೊಂದಿಗೆ ಶಾಸ್ತ್ರ ಚರ್ಚೆ ಮಾಡಿ ಅದ್ವೈತ ಸಿದ್ಧಾಂತ ಪ್ರತಿಪಾದಿಸಿದರು.</p>
+    <div class="shloka">ಶಿವ ಶಿವ ಶಿವ ಶಿವ ಶಿವ ಮಂಗಳ |<br>ಶಿವ ಸಿದ್ಧ ರೂಢ ಮಂಗಳ ಶಿವ ಮಂಗಳ ||</div>
+    <p>ಅವರ ಉಪಸ್ಥಿತಿಯಿಂದ ಜನರು ಶಾಂತಿ ಅನುಭವಿಸಿದರು. ರೋಗ ಪೀಡಿತರು ಗುಣಮುಖರಾಗಿದ್ದಾರೆ ಎಂದು ಜನ ಹೇಳಿದರು. ಆದರೆ ಸ್ವಾಮಿಗಳು ಅದು ಕೇವಲ ತಮ್ಮ ವಿಶ್ವಾಸದ ಫಲ ಎಂದು ನಮ್ರತೆಯಿಂದ ಹೇಳುತ್ತಿದ್ದರು.</p>`
+  },
+  {
+    num: 10,
+    title: "ಹುಬ್ಬಳ್ಳಿ ಆಗಮನ",
+    titleEn: "Arrival at Hubballi",
+    content: `<p>ಸುದೀರ್ಘ ದೇಶ ಪರ್ಯಟನ ನಂತರ, ೧೮೭೭ ರ ಸುಮಾರಿಗೆ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಕರ್ನಾಟಕದ ಹುಬ್ಬಳ್ಳಿಗೆ ಆಗಮಿಸಿದರು. ಆಗ ಅವರ ವಯಸ್ಸು ಕೇವಲ ೪೧ ವರ್ಷ. ಈ ಯುವ ಸಂತನ ಆಗಮನ ಹುಬ್ಬಳ್ಳಿ ಜನರಿಗೆ ಮಹಾ ವರ ಆಯಿತು.</p>
+    <p>ಮೊದಲಿಗೆ ಅವರು ಊರ ಹೊರಗೆ ಒಂದು ಮರದ ಕೆಳಗೆ ನೆಲೆಸಿದರು. ಕ್ರಮೇಣ ಅವರ ಖ್ಯಾತಿ ಹರಡಿ ಭಕ್ತರು ಬರತೊಡಗಿದರು. ಹೂರ ನಿರ್ಮಿಸಿ ಆಶ್ರಮ ಸ್ಥಾಪಿಸಿದರು.</p>
+    <div class="highlight-box">ಹುಬ್ಬಳ್ಳಿಯ ಹಳೆ ಹುಬ್ಬಳ್ಳಿಯಲ್ಲಿ ಇಂದಿಗೂ ಶ್ರೀ ಸಿದ್ಧರೂಢ ಮಠ ಆಧ್ಯಾತ್ಮಿಕ ಕೇಂದ್ರವಾಗಿ ಬೆಳಗುತ್ತಿದೆ.</div>
+    <p>ಅನೇಕ ಊರು ಗ್ರಾಮಗಳ ಜನರು ದೂರದ ರಾಜ್ಯಗಳಿಂದ ಸ್ವಾಮಿಗಳ ದರ್ಶನಕ್ಕೆ ಬರತೊಡಗಿದರು. ಬಾಲ ಗಂಗಾಧರ ತಿಲಕ್, ಮಹಾತ್ಮ ಗಾಂಧಿ ಸಹ ಅವರನ್ನು ಭೇಟಿ ಮಾಡಿದ್ದರು ಎಂದು ಉಲ್ಲೇಖಗಳಿವೆ.</p>`
+  },
+  {
+    num: 11,
+    title: "ಮಠ ಸ್ಥಾಪನೆ ಮತ್ತು ಸೇವಾ ಕಾರ್ಯಗಳು",
+    titleEn: "Establishment of Math and Service",
+    content: `<p>ಹುಬ್ಬಳ್ಳಿಯಲ್ಲಿ ನೆಲೆಸಿದ ನಂತರ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಮಠ ಒಂದು ಮಹಾ ಆಧ್ಯಾತ್ಮಿಕ ಕೇಂದ್ರವಾಯಿತು. ಜ್ಞಾನ ಅನ್ವೇಷಣೆ, ಭಕ್ತಿ, ಸೇವೆ ಮತ್ತು ಸಮಾಜ ಸುಧಾರಣೆ – ಇವೆಲ್ಲ ಮಠದ ಮೂಲ ಉದ್ದೇಶಗಳಾದವು.</p>
+    <p>ಅನ್ನ ಸಂತರ್ಪಣ, ರೋಗಿಗಳ ಸೇವೆ, ಬಡವರ ಸಹಾಯ, ಶಿಕ್ಷಣ ಪ್ರಸಾರ – ಇವು ಮಠದ ಸೇವಾ ಚಟುವಟಿಕೆಗಳಾದವು. ಇಂದಿಗೂ ಭಾರತ ಮತ್ತು ವಿದೇಶಗಳಲ್ಲಿ ೩೦೦೦ ಕ್ಕೂ ಹೆಚ್ಚು ಸಿದ್ಧರೂಢ ಮಠದ ಶಾಖೆ ಆಶ್ರಮಗಳಿವೆ.</p>
+    <div class="shloka">ಸಿದ್ಧ ಸಿದ್ಧ ಸರ್ವ ಸಿದ್ಧ ಸಿದ್ಧ ಸಿದ್ಧ ಸಿದ್ಧ |<br>ಶ್ರೀ ಸಿದ್ಧ ಗುರು ನಮೋ ನಮೋ ಅಘ ದೂರ ||</div>
+    <p>ಮಠದಲ್ಲಿ ಪ್ರತಿದಿನ ಸಾವಿರಾರು ಭಕ್ತರಿಗೆ ಅನ್ನ ನೀಡಲಾಗುತ್ತಿತ್ತು. ಯಾವ ಜಾತಿ, ಧರ್ಮ ಭೇದ ಇಲ್ಲದೆ ಎಲ್ಲರೂ ಒಂದೇ ಸಾಲಿನಲ್ಲಿ ಕುಳಿತು ಊಟ ಮಾಡಿದರು. ಇದು ಆ ಕಾಲಕ್ಕೆ ಒಂದು ಕ್ರಾಂತಿಕಾರಿ ಕ್ರಮವಾಗಿತ್ತು.</p>`
+  },
+  {
+    num: 12,
+    title: "ಶಿಷ್ಯ ಪರಂಪರೆ",
+    titleEn: "Lineage of Disciples",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಅನೇಕ ಶ್ರೇಷ್ಠ ಶಿಷ್ಯರಿದ್ದರು. ಶ್ರೀ ಗುರುನಾಥರೂಢ, ಶ್ರೀ ಶಿವಪುತ್ರ ಮಹಾ ಸ್ವಾಮಿಜಿ, ಕಬೀರದಾಸ, ಶ್ರೀ ಮುಪ್ಪಿನಾರ್ಯ, ಶ್ರೀ ನಾಗಭೂಷಣ, ಶ್ರೀ ಸ್ಯಮಾನಂದ, ಗೋವಿಂದ – ಇವರು ಪ್ರಮುಖ ಶಿಷ್ಯರು.</p>
+    <div class="highlight-box">ಗಡಗ ಸ್ವಾಮಿ, ಕಾನ್ಹಂಗಡ ಸ್ವಾಮಿ ಅರ್ಮಾಡಾಸ್ ಕೂಡ ಸಿದ್ಧರೂಢ ಮಠದ ಪ್ರಭಾವ ಪಡೆದರು.</div>
+    <p>ಪ್ರತಿ ಶಿಷ್ಯನಿಗೂ ಅವರ ಯೋಗ್ಯತೆ ಮತ್ತು ಪ್ರಕೃತಿಗೆ ಅನುಗುಣವಾಗಿ ಬೋಧಿಸಿದರು. ಭಕ್ತಿ ಮಾರ್ಗ, ಜ್ಞಾನ ಮಾರ್ಗ, ಕರ್ಮ ಮಾರ್ಗ – ಮೂರೂ ಮಾರ್ಗಗಳ ಸಾಧನೆ ಅವರ ಮಠದಲ್ಲಿ ಚಾಲ್ತಿಯಲ್ಲಿತ್ತು.</p>
+    <p>ಶಿಷ್ಯರು ನಂತರ ದೇಶದ ಮೂಲೆ ಮೂಲೆಗೆ ಹೋಗಿ ಗುರು ಬೋಧನೆ ಹರಡಿದರು. ಇಂದಿನ ಸಿದ್ಧರೂಢ ಮಠಗಳ ಬೃಹತ್ ಜಾಲ ಇದರ ಫಲಶ್ರುತಿ.</p>`
+  },
+  {
+    num: 13,
+    title: "ಸಾಯಿಬಾಬ ಮತ್ತು ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ",
+    titleEn: "Sai Baba and Siddharoodha Swami",
+    content: `<p>ಶ್ರಿರ್ಡಿ ಸಾಯಿಬಾಬ ಅವರು ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಬಗ್ಗೆ ತಮ್ಮ ಭಕ್ತರಿಗೆ ಅತ್ಯಂತ ಗೌರವದಿಂದ ಹೇಳುತ್ತಿದ್ದರು. "ಹುಬ್ಬಳ್ಳಿಗೆ ಹೋಗಿ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ದರ್ಶನ ಮಾಡಿ ಅವರ ಚರಿತ್ರೆ ಓದಿ" ಎಂದು ಅನೇಕ ಭಕ್ತರಿಗೆ ಸಾಯಿಬಾಬ ಹೇಳಿದ್ದರು.</p>
+    <div class="shloka">ಸಬ್ ಕಾ ಮಾಲಿಕ್ ಏಕ್ | ಎಲ್ಲರ ಒಡೆಯ ಒಬ್ಬನೇ –<br>ಸಾಯಿ ಮತ್ತು ಸಿದ್ಧರೂಢ ಇಬ್ಬರ ಸಂದೇಶ ಒಂದೇ</div>
+    <p>ಇಬ್ಬರೂ ಮಹಾ ಸಂತರ ಬೋಧನೆಯಲ್ಲಿ ಅನೇಕ ಸಾಮ್ಯಗಳಿದ್ದವು. ಜಾತಿ ಭೇದ ನಿರಾಕರಣ, ಎಲ್ಲ ಧರ್ಮಗಳ ಸಮಾನತೆ, ಮಾನವ ಸೇವೆ ಮಾಧವ ಸೇವೆ – ಇವು ಇಬ್ಬರ ಮೂಲ ತತ್ವಗಳಾಗಿದ್ದವು.</p>
+    <p>ಅನೇಕ ಭಕ್ತರು ಸಿದ್ಧರೂಢ ಮಠ ಮತ್ತು ಶಿರ್ಡಿ ಸಾಯಿ ಮಠ ಎರಡಕ್ಕೂ ಸೇರಿದ್ದರು. ಈ ಎರಡು ಮಹಾ ಸಂತರ ಆಶೀರ್ವಾದ ಅವರಿಗೆ ಲಭ್ಯವಾಗಿತ್ತು.</p>`
+  },
+  {
+    num: 14,
+    title: "ಭಕ್ತರ ಅನುಭವ ಕಥೆಗಳು – ಭಾಗ ೧",
+    titleEn: "Devotee Stories - Part 1",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ಚರಿತ್ರೆಯಲ್ಲಿ ಅನೇಕ ಭಕ್ತರ ಅನುಭವ ಕಥೆಗಳು ಮನಸ್ಸನ್ನು ಮುಟ್ಟುತ್ತವೆ. ಒಬ್ಬ ಬಡ ರೈತ ಬರ ತಂದ ಸಂಕಟದಲ್ಲಿ ಸ್ವಾಮಿಗಳ ಕಡೆ ಹೋದ. ಅವರು ಅವನ ಜಮೀನಿನ ಕಡೆ ನೋಡಿ "ಹೋಗು, ಮಳೆ ಬರುತ್ತದೆ" ಎಂದರು. ಮರುದಿನ ಮಳೆ ಸುರಿಯಿತು.</p>
+    <p>ಒಬ್ಬ ವ್ಯಾಪಾರಿ ದಿವಾಳಿಯ ಅಂಚಿನಲ್ಲಿ ಬಂದ. ಸ್ವಾಮಿಗಳು "ನಿಮ್ಮ ವ್ಯಾಪಾರ ಸರಿಯಾಗಿ ನಡೆಸು, ಮೋಸ ಮಾಡಬೇಡ, ದೇವರ ಅನುಗ್ರಹ ತಪ್ಪಿದರೆ ಏನು ಮಾಡಿದರೂ ಲಾಭ ಇಲ್ಲ" ಎಂದು ಬೋಧಿಸಿದರು. ಭಕ್ತ ಪ್ರಾಮಾಣಿಕ ಮಾರ್ಗದಲ್ಲಿ ಮತ್ತೆ ಏಳಿಗೆ ಹೊಂದಿದ.</p>
+    <div class="highlight-box">ಸ್ವಾಮಿಗಳ ಪ್ರಕಾರ: "ಪವಾಡ ಮಾಡಲು ಬಂದ ನಾನಲ್ಲ, ಜ್ಞಾನ ನೀಡಲು ಬಂದಿರುವೆ. ಪ್ರಾಮಾಣಿಕ ಜೀವನ ನಡೆಸಿದರೆ ದೇವರ ಕೃಪೆ ತಾನಾಗಿ ಸಿಗುತ್ತದೆ."</div>`
+  },
+  {
+    num: 15,
+    title: "ಭಕ್ತರ ಅನುಭವ ಕಥೆಗಳು – ಭಾಗ ೨",
+    titleEn: "Devotee Stories - Part 2",
+    content: `<p>ಒಂದು ಮಹಿಳೆ ತನ್ನ ಮಗ ತೀರ ರೋಗಿ ಎಂದು ಗೋಳಾಡುತ್ತಾ ಬಂದಳು. ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಪ್ರಸಾದ ಕೊಟ್ಟು "ಮಗನಿಗೆ ಮನೆಗೆ ಹೋಗು, ಒಳ್ಳೆಯದಾಗುತ್ತದೆ" ಎಂದರು. ಆಕೆ ಮನೆಗೆ ಹೋಗುವ ಮೊದಲೇ ಮಗ ಸ್ವಸ್ಥನಾಗಿದ್ದ.</p>
+    <p>ಒಬ್ಬ ನಿರಾಶಾವಾದಿ ಯುವಕ "ಈ ಜೀವನ ನಿರರ್ಥಕ" ಎಂದು ಬಂದ. ಸ್ವಾಮಿಗಳು ಅವನ ಕಥೆ ಕೇಳಿ, "ನೀನು ದೇವರ ಸೃಷ್ಟಿ. ನಿನ್ನ ಸಾಮರ್ಥ್ಯ ಅಪಾರ. ಸ್ವಯಂ ಗುರುತಿಸು, ಬದುಕಿನ ಮೌಲ್ಯ ತಿಳಿಯಿತು" ಎಂದು ಪ್ರೋತ್ಸಾಹಿಸಿದರು. ಆ ಯುವಕ ನಂತರ ಸಮಾಜ ಸೇವಕನಾದ.</p>
+    <div class="shloka">ಸರ್ವ ಜೀವರ ಒಳಗಿಹ ಶಿವನ ಕಾಣದೆ<br>ಹೊರ ಮಂದಿರ ಶಿಲೆ ಪೂಜಿಸಿ ಫಲ ಏನು</div>`
+  },
+  {
+    num: 16,
+    title: "ಅದ್ವೈತ ತತ್ವ ಬೋಧನೆ",
+    titleEn: "Teachings on Advaita Philosophy",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಬೋಧನೆ ಅದ್ವೈತ ವೇದಾಂತದ ಮೇಲೆ ಆಧಾರಿತ. "ಬ್ರಹ್ಮ ಸತ್ಯ, ಜಗನ್ಮಿಥ್ಯಾ, ಜೀವೋ ಬ್ರಹ್ಮೈವ ನ ಪರಃ" – ಆದಿ ಶಂಕರರ ಈ ಮಹಾ ವಾಕ್ಯ ಅವರ ಜೀವನ ಆಧಾರ.</p>
+    <div class="shloka">ಅಹಂ ಬ್ರಹ್ಮಾಸ್ಮಿ | ತತ್ತ್ವಮಸಿ | ಪ್ರಜ್ಞಾನಂ ಬ್ರಹ್ಮ |<br>ಅಯಮಾತ್ಮಾ ಬ್ರಹ್ಮ – ಚತುರ್ ಮಹಾ ವಾಕ್ಯಗಳ ಸಾರ</div>
+    <p>ಜೀವ ಮತ್ತು ಬ್ರಹ್ಮ ಬೇರೆ ಬೇರೆ ಎಂಬ ಭ್ರಮೆ ಹೋಗಲಾಡಿಸುವುದೇ ಸಾಧನೆಯ ಪರಮ ಉದ್ದೇಶ ಎಂದು ಅವರು ಸ್ಪಷ್ಟ ಪಡಿಸಿದರು. ಈ ದ್ವೈತ ಭಾವ ಅಜ್ಞಾನದಿಂದ ಹುಟ್ಟುತ್ತದೆ. ಸ್ವಸ್ವರೂಪ ಜ್ಞಾನ ಹೊಂದಿದಾಗ ಮೋಕ್ಷ ತಾನಾಗಿ ಬರುತ್ತದೆ.</p>
+    <p>ಧ್ಯಾನ, ವಿಚಾರ ಮತ್ತು ಗ್ರಂಥ ಅಧ್ಯಯನ – ಈ ಮೂರು ಸಾಧನೆಯ ಮೆಟ್ಟಿಲುಗಳು ಎಂದು ಅವರು ಬೋಧಿಸಿದರು.</p>`
+  },
+  {
+    num: 17,
+    title: "ನಿಜಗುಣ ಶಿವಯೋಗಿ ಪ್ರಭಾವ",
+    titleEn: "Influence of Nijaguna Shivayogi",
+    content: `<p>ಮಧ್ಯಕಾಲೀನ ಕನ್ನಡ ಸಂತ ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳ ಕೈವಲ್ಯ ಪದ್ಧತಿ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಸಾಧನೆಯ ಮೂಲ ಆಧಾರ. ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳು ರಾಜ ಮನೆತನದಲ್ಲಿ ಹುಟ್ಟಿ ಸಂನ್ಯಾಸ ತೊಟ್ಟ ಸಂತ.</p>
+    <p>ಶಿವಜ್ಞಾನ ಬೋಧ, ಕೈವಲ್ಯ ಪದ್ಧತಿ ಮತ್ತು ಶಿವ ಯೋಗ – ಇವು ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳ ಮೂಲ ಗ್ರಂಥಗಳು. ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಇವುಗಳನ್ನು ಆಳವಾಗಿ ಅಧ್ಯಯನ ಮಾಡಿ ತಮ್ಮ ಬೋಧನೆಯಲ್ಲಿ ಅಳವಡಿಸಿಕೊಂಡರು.</p>
+    <div class="highlight-box">ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ನಿಜಗುಣ ಶಿವಯೋಗಿಗಳ ಪುನರ್ಜನ್ಮ ಎಂದು ಅನೇಕ ಭಕ್ತರು ನಂಬಿದ್ದರು, ಮತ್ತು ಅದು ಸ್ವಾಮಿಗಳ ಗ್ರಂಥ ಜ್ಞಾನ ಮತ್ತು ಬೋಧನಾ ಶೈಲಿಯಿಂದ ದೃಢಪಟ್ಟಿತು.</div>`
+  },
+  {
+    num: 18,
+    title: "ಮಹಿಳಾ ಉದ್ಧಾರ ಮತ್ತು ಸಮಾಜ ಸೇವೆ",
+    titleEn: "Women's Upliftment and Social Service",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಕಾಲದಲ್ಲಿ ಮಹಿಳೆಯರ ಸ್ಥಾನ ಸಮಾಜದಲ್ಲಿ ತೀರ ಕೆಳಮಟ್ಟದಲ್ಲಿತ್ತು. ವಿಧವೆಯರ ಕಷ್ಟ, ಬಾಲ್ಯ ವಿವಾಹ, ಅನಕ್ಷರತೆ – ಇವು ಮಹಿಳೆಯರನ್ನು ಕಾಡುತ್ತಿದ್ದವು.</p>
+    <p>ಸ್ವಾಮಿಗಳು ಮಹಿಳೆಯರಿಗೂ ಆಧ್ಯಾತ್ಮಿಕ ಜ್ಞಾನ ಪಡೆಯುವ ಹಕ್ಕಿದೆ ಎಂದು ಪ್ರತಿಪಾದಿಸಿದರು. ಮಠದಲ್ಲಿ ಮಹಿಳೆಯರಿಗೂ ಸ್ವಾಗತ. ಅವರ ಸಮಸ್ಯೆ ಆಲಿಸಿ ಮಾರ್ಗದರ್ಶನ ನೀಡಿದರು.</p>
+    <div class="shloka">ಶಕ್ತಿ ರೂಪಿಣಿ ನಾರಿ ಶಿವ ಸ್ವರೂಪಿಣಿ |<br>ಅವಳ ಪೂಜಿಸಿ ಮೋಕ್ಷ ಪಡೆ ಮನ ಸಿದ್ಧ ||</div>
+    <p>ಅನೇಕ ಮಹಿಳಾ ಭಕ್ತರು ಸ್ವಾಮಿಗಳ ಶಿಷ್ಯತ್ವ ಸ್ವೀಕರಿಸಿ ಆಧ್ಯಾತ್ಮಿಕ ಮಾರ್ಗದಲ್ಲಿ ಉನ್ನತಿ ಸಾಧಿಸಿದರು. ಸ್ತ್ರೀ ಮತ್ತು ಪುರುಷ ಇಬ್ಬರಿಗೂ ಮೋಕ್ಷ ಸಾಧ್ಯ ಎಂದು ಅವರು ಘಂಟಾಘೋಷವಾಗಿ ಸಾರಿದರು.</p>`
+  },
+  {
+    num: 19,
+    title: "ಸ್ವಾಮಿಗಳ ಜೀವನ ಶೈಲಿ",
+    titleEn: "Lifestyle of the Swami",
+    content: `<p>ಸದ್ಗುರು ಸಿದ್ಧರೂಢ ಮಹಾರಾಜ್ ಜೀವನ ಪರ್ಯಂತ ಒಬ್ಬ ನಿಸ್ಪೃಹ ಸಂನ್ಯಾಸಿಯ ಜೀವನ ನಡೆಸಿದರು. ಸರಳ ವಸ್ತ್ರ, ಕಮಂಡಲ ಮತ್ತು ದಂಡ – ಇದಿಷ್ಟೇ ಅವರ ಆಸ್ತಿ.</p>
+    <p>ಅವರು ಎಂದೂ ಹಣ ಮುಟ್ಟಲಿಲ್ಲ, ಸ್ವಂತ ಆಸ್ತಿ ಸಂಗ್ರಹಿಸಲಿಲ್ಲ. ಭಕ್ತರು ತಂದ ಕಾಣಿಕೆ ತಕ್ಷಣ ಬಡವರಿಗೆ ಮತ್ತು ಮಠದ ಸೇವೆಗೆ ವಿತರಿಸಲಾಗುತ್ತಿತ್ತು.</p>
+    <div class="highlight-box">ಅಲ್ಪ ನಿದ್ರೆ, ಅಲ್ಪ ಆಹಾರ, ನಿರಂತರ ಧ್ಯಾನ – ಸ್ವಾಮಿಗಳ ಇಡೀ ಜೀವನ ಶೈಲಿ ಇದರ ಸ್ಥೂಲ ರೂಪ.</div>
+    <p>ಸ್ವಾಮಿಗಳು ಮಕ್ಕಳೊಂದಿಗೆ ಆಡಲು ಬಲು ಇಷ್ಟ ಪಡುತ್ತಿದ್ದರು. ಮಕ್ಕಳ ಮುಗ್ಧತೆ ಮತ್ತು ಶುದ್ಧ ಮನಸ್ಸಿನಲ್ಲಿ ಅವರು ದೈವತ್ವ ಕಾಣುತ್ತಿದ್ದರು. ಮಕ್ಕಳಿಗೆ ಅವರ ಕಡೆ ಸ್ವಾಭಾವಿಕ ಆಕರ್ಷಣೆ ಇತ್ತು.</p>`
+  },
+  {
+    num: 20,
+    title: "ಮೌನ ಮತ್ತು ಏಕಾಂತ ಸಾಧನೆ",
+    titleEn: "Silence and Solitary Spiritual Practice",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಆಗಾಗ ದೀರ್ಘ ಮೌನ ವ್ರತ ಆಚರಿಸುತ್ತಿದ್ದರು. ಮಾತು ಶಕ್ತಿ ವ್ಯಯ ಎಂದು ನಂಬಿದ ಅವರು ಅಗತ್ಯ ಇದ್ದಾಗ ಮಾತ್ರ ಮಾತಾಡುತ್ತಿದ್ದರು. ಮೌನದ ಭಾಷೆ ಮಾತಿಗಿಂತ ಹೆಚ್ಚು ಶಕ್ತಿಶಾಲಿ ಎಂದು ಅವರ ನಂಬಿಕೆ.</p>
+    <div class="shloka">ಮಾತು ಮಾಡಿ ಮೌನ ಕೆಡಿಸಬೇಡ |<br>ಆಂತರ್ಯದ ಶಿವ ಮೌನದಲ್ಲಿ ನಲಿಯುತ್ತಿರುವ ||</div>
+    <p>ವರ್ಷಕ್ಕೊಮ್ಮೆ ಅವರು ಏಕಾಂತ ಶಿಬಿರ ಮಾಡಿ ಧ್ಯಾನ ನಿರತರಾಗುತ್ತಿದ್ದರು. ಅಂತಹ ಸಮಯದಲ್ಲಿ ಯಾರನ್ನೂ ಭೇಟಿ ಮಾಡುತ್ತಿರಲಿಲ್ಲ. ಆದರೆ ಮೊದಲ ದಿನ ಬಂದ ಅಗ್ರ ಶ್ರೇಣಿ ಶಿಷ್ಯರಿಗೆ ಮಾತ್ರ ಅಂತರ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಿದ್ದರು.</p>
+    <p>ಮೌನ ಕೇವಲ ಮಾತಿಲ್ಲದ ಸ್ಥಿತಿ ಮಾತ್ರವಲ್ಲ, ಮನಸ್ಸು ಶಾಂತ ಆಗುವ ಸ್ಥಿತಿ ಎಂದು ಸ್ವಾಮಿಗಳು ವಿವರಿಸುತ್ತಿದ್ದರು.</p>`
+  },
+  {
+    num: 21,
+    title: "ಸ್ವಾಮಿಗಳ ಶಿಷ್ಯ ಮಾರ್ಗದರ್ಶನ",
+    titleEn: "Guiding Disciples on the Path",
+    content: `<p>ಪ್ರತಿ ಶಿಷ್ಯನ ಸ್ವಭಾವ ಮತ್ತು ಸಾಧನಾ ಮಟ್ಟವನ್ನು ಅರಿತು ಅದಕ್ಕೆ ಅನುಗುಣ ಮಾರ್ಗ ಸೂಚಿಸುತ್ತಿದ್ದರು. ಒಬ್ಬ ಭಕ್ತಿ ಮಾರ್ಗದ ಸಾಧಕನಿಗೆ ಭಜನ ಕೀರ್ತನ, ಇನ್ನೊಬ್ಬ ಜ್ಞಾನ ಸಾಧಕನಿಗೆ ಗ್ರಂಥ ಅಧ್ಯಯನ, ಮತ್ತೊಬ್ಬ ಕರ್ಮ ಮಾರ್ಗದ ಸಾಧಕನಿಗೆ ನಿಸ್ಕಾಮ ಕರ್ಮ.</p>
+    <p>ಶಿಷ್ಯ-ಗುರು ಸಂಬಂಧ ಬಾಹ್ಯ ಆಚರಣೆಯಲ್ಲ, ಅದು ಆಂತರಿಕ ಪ್ರೀತಿ ಮತ್ತು ಶ್ರದ್ಧೆಯ ಸಂಬಂಧ ಎಂದು ಅವರು ಪ್ರತಿಪಾದಿಸಿದರು. ಗುರು ಒಳಗಿನ ಮಾರ್ಗ ತೋರಿಸುತ್ತಾನೆ, ಸಾಧನೆ ಶಿಷ್ಯ ಮಾಡಬೇಕು.</p>
+    <div class="shloka">ಗುರು ದೀಪ ಬೆಳಗಿ ಕೊಡುವ ಬೆಳಕು |<br>ಶಿಷ್ಯ ಅದರ ಬೆಳಕಿನಲ್ಲಿ ನಡೆಯಬೇಕು ||</div>`
+  },
+  {
+    num: 22,
+    title: "ಬಾಲ ಗಂಗಾಧರ ತಿಲಕ್ ಭೇಟಿ",
+    titleEn: "Visit of Bal Gangadhar Tilak",
+    content: `<p>ಸ್ವಾತಂತ್ರ್ಯ ಚಳವಳಿ ನಾಯಕ ಬಾಲ ಗಂಗಾಧರ ತಿಲಕ್ ಅವರು ಸಿದ್ಧರೂಢ ಮಠಕ್ಕೆ ಭೇಟಿ ನೀಡಿದ್ದರು. ಸಂತನ ಅಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿ ಮತ್ತು ಸಾಮಾಜಿಕ ಬೋಧನೆ ತಿಲಕರನ್ನು ಆಕರ್ಷಿಸಿತ್ತು.</p>
+    <p>ಸ್ವಾಮಿಗಳು ತಿಲಕರ ದೇಶ ಭಕ್ತಿಯನ್ನು ಕೊಂಡಾಡಿದರು. "ದೇಶ ಸೇವೆ ದೈವ ಸೇವೆ ಎಂದು ಭಾವಿಸಿ ಮಾಡುವವರಿಗೆ ಮೋಕ್ಷ ಖಚಿತ" ಎಂದು ಹೇಳಿದರು.</p>
+    <div class="highlight-box">ರಾಜಕೀಯ ಮತ್ತು ಆಧ್ಯಾತ್ಮ – ಎರಡೂ ಮಾನವ ಸಮಾಜದ ಉದ್ಧಾರಕ್ಕೆ ಅಗತ್ಯ ಎಂಬ ಸ್ವಾಮಿಗಳ ನಿಲುವು ದಾಖಲೆಯಲ್ಲಿ ಉಳಿದಿದೆ.</div>
+    <p>ಮಹಾತ್ಮ ಗಾಂಧಿ ಕೂಡ ಸಿದ್ಧರೂಢ ಮಠ ಮತ್ತು ಅದರ ಸೇವಾ ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಅತ್ಯಂತ ಗೌರವ ಹೊಂದಿದ್ದರು.</p>`
+  },
+  {
+    num: 23,
+    title: "ಧ್ಯಾನ ಮತ್ತು ಶಿವ ಯೋಗ ಬೋಧನೆ",
+    titleEn: "Teachings on Dhyana and Shiva Yoga",
+    content: `<p>ಶಿವ ಯೋಗ ಎಂದರೆ ಶಿವನ ಜ್ಞಾನ ಅರಸುವ ಮಾರ್ಗ. ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಶಿವ ಯೋಗದ ಸಾಧನೆಯ ಕ್ರಮ ವಿವರಿಸಿದರು. ಮೊದಲ ಹಂತ ಕಾಯ ಶುದ್ಧಿ, ಎರಡನೆ ಹಂತ ಮನ ಶುದ್ಧಿ, ಮೂರನೆ ಹಂತ ಬುದ್ಧಿ ಶುದ್ಧಿ.</p>
+    <div class="shloka">ಹ್ರಂ ಹ್ರೀಂ ಕ್ಲೀಂ ಶಿವಾಯ ನಮಃ |<br>ನಮಃ ಶಿವಾಯ ನಮಃ ಸ್ವಾಹಾ ||</div>
+    <p>ಅಂಗ ಪ್ರತ್ಯಂಗ ಸ್ವರೂಪ ಲಿಂಗ ಧ್ಯಾನ, ಅಷ್ಟ ಆವರಣ ಅರ್ಚನೆ, ಪ್ರಾಣ ಲಿಂಗ ಪೂಜೆ – ಇವು ವೀರಶೈವ ಶಿವ ಯೋಗ ಸಾಧನಾ ಕ್ರಮಗಳು. ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಇದರ ತಿರುಳನ್ನು ಸರಳ ಭಾಷೆಯಲ್ಲಿ ವಿವರಿಸಿದರು.</p>
+    <p>ಹೊರ ದೇವಸ್ಥಾನಕ್ಕಿಂತ ಒಳ ದೇವಸ್ಥಾನ ಮಹತ್ವದ್ದು. ಹೃದಯ ಕಮಲದಲ್ಲಿ ಶಿವ ನೆಲೆಸಿದ್ದಾನೆ, ಅವನ ಅರಿವು ಪಡೆಯುವ ಮಾರ್ಗ ಧ್ಯಾನ ಮಾತ್ರ ಎಂದು ಬೋಧಿಸಿದರು.</p>`
+  },
+  {
+    num: 24,
+    title: "ಭಕ್ತರ ಸಮಸ್ಯೆ ನಿವಾರಣ – ವಿವಿಧ ಘಟನೆಗಳು",
+    titleEn: "Resolving Devotees' Problems",
+    content: `<p>ಸಿದ್ಧರೂಢ ಮಠಕ್ಕೆ ಪ್ರತಿದಿನ ಸಾಕಷ್ಟು ಭಕ್ತರು ತಮ್ಮ ಸಮಸ್ಯೆ ಹಿಡಿದು ಬರುತ್ತಿದ್ದರು. ಸ್ವಾಮಿಗಳು ಪ್ರತಿಯೊಬ್ಬರ ಸಮಸ್ಯೆ ಕೇಳಿ ಮಾರ್ಗದರ್ಶನ ನೀಡುತ್ತಿದ್ದರು.</p>
+    <p>ಒಮ್ಮೆ ಒಬ್ಬ ವ್ಯಕ್ತಿ ತನ್ನ ಮಗ ಓದಿಗೆ ಆಸಕ್ತಿ ತೋರಿಸದ ಎಂದು ಬಂದ. ಸ್ವಾಮಿಗಳು ಆ ಮಗನನ್ನು ಕರೆದು ಆಟ ಆಡಿ, ಮಾತಾಡಿ, ಅವನ ಗುಣ ಅರಿತು ಅವನಿಗೆ ಕೈ ಕಸುಬು ಕಲಿ ಎಂದರು. ಆ ಮಗ ಮುಂದೆ ದೊಡ್ಡ ಕಾರ್ಪೆಂಟರ್ ಆದ.</p>
+    <div class="highlight-box">ಪ್ರತಿ ಮಗುವಿಗೂ ಒಂದು ವಿಶಿಷ್ಟ ಸಾಮರ್ಥ್ಯ ಇದೆ, ಅದನ್ನು ಅರಿತು ಬೆಳೆಸಿ ಎಂಬ ಸ್ವಾಮಿಗಳ ಸಂದೇಶ ಇಂದಿಗೂ ಪ್ರಸ್ತುತ.</div>`
+  },
+  {
+    num: 25,
+    title: "ಸಮಾಧಿ ಮತ್ತು ಶಿವಯೋಗ ಸ್ಥಿತಿ",
+    titleEn: "Samadhi and Shivayoga State",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಆಗಾಗ ದೀರ್ಘ ಸಮಾಧಿ ಸ್ಥಿತಿಯಲ್ಲಿ ಇರುತ್ತಿದ್ದರು. ಅಂತಹ ಸಮಯದಲ್ಲಿ ಗಂಟೆ ಕ್ಕೆ ಕಣ್ಣು ಮಿಟಿಕಿಸದೆ ನಿಶ್ಚಲ ಧ್ಯಾನ ಮಾಡುತ್ತಿದ್ದರು. ಭಕ್ತರು ಅವರನ್ನು ನೋಡಿ ಭಯ ಭಕ್ತಿಯಿಂದ ಮೌನ ವಹಿಸಿ ಕಾಯುತ್ತಿದ್ದರು.</p>
+    <div class="shloka">ಸಮಾಧಿ ಸ್ಥಿತಿ ಎಂದರೆ ಮೃತ್ಯುವಲ್ಲ |<br>ಅದು ಅತ್ಯುನ್ನತ ಚೇತನ ಜಾಗೃತ ಸ್ಥಿತಿ ||</div>
+    <p>ಸಮಾಧಿಯಿಂದ ಎಚ್ಚರ ತರಿಸಲು ಭಕ್ತರು ಓಂ ನಾಮ ಜಪ ಮಾಡುತ್ತಿದ್ದರು. ಸ್ವಾಮಿಗಳು ಮೆಲ್ಲಗೆ ಕಣ್ಣು ತೆರೆದು ಸ್ಮಿತ ಮುಖದಿಂದ ಭಕ್ತರನ್ನು ನೋಡುತ್ತಿದ್ದರು. ಆ ದೃಷ್ಟಿಯಲ್ಲಿ ಒಂದು ದಿವ್ಯ ಶಾಂತಿ ಇತ್ತು.</p>`
+  },
+  {
+    num: 26,
+    title: "ಪ್ರಸಂಗ ಕಥೆಗಳು – ಮಾನವ ಸೇವೆ",
+    titleEn: "Anecdotes - Human Service",
+    content: `<p>ಒಮ್ಮೆ ರಾತ್ರಿ ಮಳೆ ಸುರಿಯುತ್ತಿತ್ತು. ಒಬ್ಬ ಅನಾಥ ಅನಾರೋಗ್ಯ ಮನುಷ್ಯ ಮಠದ ಬಾಗಿಲಿಗೆ ಬಂದ. ಸ್ವಾಮಿಗಳು ಅವನನ್ನು ಒಳಗೆ ತಂದು ಊಟ ನೀಡಿ ವಾಸ ಮಾಡಿಸಿದರು. ಭಕ್ತರು ಆ ಮನುಷ್ಯ ತಕ್ಕ ಮನುಷ್ಯನಲ್ಲ ಎಂದರು. ಸ್ವಾಮಿಗಳು "ಅವನಲ್ಲೂ ಶಿವ ಇದ್ದಾನೆ" ಎಂದು ಸ್ಪಷ್ಟ ಪಡಿಸಿದರು.</p>
+    <div class="shloka">ದರಿದ್ರ ನಾರಾಯಣ ಸೇವೆ |<br>ಅದೇ ನಿಜ ದೇವ ಸೇವೆ ||</div>
+    <p>ಮಾನವ ಸೇವೆ ಮಾಧವ ಸೇವೆ – ಈ ತತ್ವ ಅವರ ದಿನ ಜೀವನದಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತಿತ್ತು. ಎಷ್ಟೋ ಜನ ಅನಾಥ, ರೋಗಿ, ಬಡವರಿಗೆ ಮಠ ಆಶ್ರಯ ನೀಡಿ ಸಾಕಿದೆ.</p>`
+  },
+  {
+    num: 27,
+    title: "ಸಂಕಟ ಹರಣ – ಭಕ್ತ ರಕ್ಷಣ",
+    titleEn: "Removing Suffering - Protecting Devotees",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಚರಿತ್ರೆಯಲ್ಲಿ ಅನೇಕ ಘಟನೆಗಳು ಭಕ್ತರ ಸಂಕಟ ಹರಣದ ಬಗ್ಗೆ ದಾಖಲಾಗಿವೆ. ಒಬ್ಬ ರೈತ ಭೂಮಿ ಕಳೆದು ಕೊಂಡಿದ್ದ. ನ್ಯಾಯಾಲಯ ವಿರುದ್ಧ ತೀರ್ಪು ನೀಡಿತ್ತು. ಅವನು ಸ್ವಾಮಿಗಳ ಬಳಿ ಬಂದ.</p>
+    <p>ಸ್ವಾಮಿಗಳು "ಮೇಲಿನ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸು, ಸತ್ಯ ಗೆಲ್ಲುತ್ತದೆ" ಎಂದರು. ರೈತ ಹೈಕೋರ್ಟ್ ನಲ್ಲಿ ಮೊಕದ್ದಮೆ ಹಾಕಿ ಗೆದ್ದ. ಅವನ ಪ್ರಕಾರ ಇದು ಸ್ವಾಮಿಗಳ ಆಶೀರ್ವಾದ.</p>
+    <div class="highlight-box">ಸ್ವಾಮಿಗಳ ಆಶೀರ್ವಾದ ಎಂದರೆ ಮಂತ್ರ ತಂತ್ರ ಮಾಟ ಮಾಡುವುದಲ್ಲ, ಸರಿಯಾದ ಮಾರ್ಗದಲ್ಲಿ ನಡೆಯಲು ಪ್ರೇರಣೆ ನೀಡುವುದು.</div>`
+  },
+  {
+    num: 28,
+    title: "ಜ್ಞಾನ ಮತ್ತು ಭಕ್ತಿ ಸಮನ್ವಯ",
+    titleEn: "Synthesis of Jnana and Bhakti",
+    content: `<p>ಜ್ಞಾನ ಮತ್ತು ಭಕ್ತಿ ಒಂದೇ ನಾಣ್ಯದ ಎರಡು ಮುಖ ಎಂದು ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಪ್ರತಿಪಾದಿಸಿದರು. ಜ್ಞಾನ ಇಲ್ಲದ ಭಕ್ತಿ ಅಂಧ ಭಕ್ತಿ, ಭಕ್ತಿ ಇಲ್ಲದ ಜ್ಞಾನ ಶುಷ್ಕ ಬೌದ್ಧಿಕ ಕಸರತ್ತು.</p>
+    <div class="shloka">ಜ್ಞಾನ ಭಕ್ತಿ ಎರಡೂ ಬೇಕು ಜೀವಕೆ |<br>ಒಂದಿಲ್ಲದ ಮತ್ತೊಂದು ನಿಷ್ಪ್ರಯೋಜಕ ||</div>
+    <p>ಭಕ್ತಿ ಮಾರ್ಗ ಹೃದಯವನ್ನು ಮೃದು ಮಾಡುತ್ತದೆ, ಜ್ಞಾನ ಮಾರ್ಗ ಬುದ್ಧಿಯನ್ನು ತೀಕ್ಷ್ಣ ಮಾಡುತ್ತದೆ. ಎರಡೂ ಸೇರಿ ಸಂಪೂರ್ಣ ಮನುಷ್ಯ ರೂಪ ನೀಡುತ್ತದೆ ಎಂದು ಅವರ ಬೋಧನೆ.</p>`
+  },
+  {
+    num: 29,
+    title: "ಕರ್ಮ ಯೋಗ ಮತ್ತು ನಿಸ್ಕಾಮ ಕರ್ಮ",
+    titleEn: "Karma Yoga and Nishkama Karma",
+    content: `<p>ಭಗವದ್ಗೀತೆಯ ನಿಸ್ಕಾಮ ಕರ್ಮ ತತ್ವ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ಆಚರಣೆಯ ಮೂಲ. ಫಲ ನಿರೀಕ್ಷೆ ಇಲ್ಲದೆ ಕರ್ಮ ಮಾಡಿ ಎಂದು ಅವರು ತಮ್ಮ ಜೀವನದಲ್ಲಿ ತೋರಿಸಿಕೊಟ್ಟರು.</p>
+    <p>ಭಕ್ತರ ಸೇವೆ ಮಾಡಿದರು, ಅನ್ನ ನೀಡಿದರು, ಜ್ಞಾನ ಹಂಚಿದರು – ಯಾವ ಪ್ರತಿಫಲ ಬಯಸದೆ. ಶ್ರೇಯಸ್ಸನ್ನು ದೇವರ ಕಾರ್ಯ ಎಂದು ಭಾವಿಸಿ ಮಾಡಿದರು.</p>
+    <div class="highlight-box">ಕರ್ಮ ಮಾಡದೆ ಅದರ ಫಲ ಪಡೆಯ ಬಯಸುವವ ಮೂರ್ಖ. ಕರ್ಮ ಮಾಡಿ ಫಲ ಪಡೆಯ ಬಯಸುವವ ವ್ಯಾಪಾರಿ. ಕರ್ಮ ಮಾಡಿ ಫಲ ದೇವರಿಗೆ ಅರ್ಪಿಸುವವ ಭಕ್ತ – ಸ್ವಾಮಿಗಳ ಸಂದೇಶ.</div>`
+  },
+  {
+    num: 30,
+    title: "ಶ್ರೀಮದ್ ಭಗವದ್ಗೀತೆ ಮತ್ತು ಉಪನಿಷತ್ ಬೋಧನೆ",
+    titleEn: "Teachings from Bhagavad Gita and Upanishads",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಭಗವದ್ಗೀತೆ, ಉಪನಿಷತ್ತು ಮತ್ತು ಬ್ರಹ್ಮ ಸೂತ್ರ – ಈ ಮೂರು ಪ್ರಸ್ಥಾನ ತ್ರಯಿಗಳ ಆಳ ಅಧ್ಯಯನ ಮಾಡಿದ್ದರು. ಅವರ ಬೋಧನೆಯಲ್ಲಿ ಈ ಗ್ರಂಥಗಳ ಸಾರ ಸ್ಥಳ ಕಾಲಕ್ಕೆ ತಕ್ಕಂತೆ ಅಳವಡಿಸಲಾಗಿತ್ತು.</p>
+    <div class="shloka">ಸರ್ವ ಧರ್ಮಾನ್ ಪರಿತ್ಯಜ್ಯ ಮಾಮೇಕಂ ಶರಣಂ ವ್ರಜ |<br>ಅಹಂ ತ್ವಾ ಸರ್ವ ಪಾಪೇಭ್ಯೋ ಮೋಕ್ಷಯಿಷ್ಯಾಮಿ ಮಾ ಶುಚಃ ||</div>
+    <p>ಉಪನಿಷತ್ತಿನ ಮಹಾ ವಾಕ್ಯಗಳ ಸರಳ ವ್ಯಾಖ್ಯಾನ ಅವರ ಶ್ರೇಷ್ಠ ಕೊಡುಗೆ. "ತತ್ ತ್ವಮ್ ಅಸಿ" – ಅದು ನೀನೇ ಆಗಿರುವೆ, ಎಂಬ ಛಾಂದೋಗ್ಯ ಉಪನಿಷತ್ ಮಹಾ ವಾಕ್ಯ ಅವರ ಮೆಚ್ಚಿನ ಬೋಧನೆ.</p>`
+  },
+  {
+    num: 31,
+    title: "ವಿರೋಧ ಮತ್ತು ಪರೀಕ್ಷೆ",
+    titleEn: "Opposition and Tests",
+    content: `<p>ಎಲ್ಲ ಮಹಾ ಸಂತರಂತೆ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳೂ ವಿರೋಧ ಎದುರಿಸಿದರು. ಅವರ ಜಾತಿ ಭೇದ ನಿರಾಕರಣ, ಸಮಾನ ಭೋಜನ ಮತ್ತು ಎಲ್ಲರಿಗೂ ಮೋಕ್ಷ ಮಾರ್ಗ – ಈ ನಿಲುವುಗಳು ಸಂಪ್ರದಾಯವಾದಿಗಳ ವಿರೋಧ ತಂದವು.</p>
+    <p>ಕೆಲ ಜಾತಿ ಮುಖ್ಯಸ್ಥರು ಲಿಂಗ ಧರಿಸದ ಸ್ವಾಮಿಯನ್ನು ಲಿಂಗಾಯತ ಶಿಷ್ಯ ಮಾಡಿಕೊಳ್ಳುವ ವಿರುದ್ಧ ಒತ್ತಡ ಹಾಕಿದರು. ಅವರ ಮೇಲೆ ದಾಳಿ ಮಾಡಿ ತಲೆಯ ಮೇಲೆ ಕೆಂಡ ಹಾಕಿದರು ಎಂದು ದಾಖಲೆಗಳಿವೆ.</p>
+    <div class="highlight-box">ಆದರೆ ಸ್ವಾಮಿಗಳು ವಿಚಲಿತರಾಗಲಿಲ್ಲ. "ಶಿವ ಸಂಕಲ್ಪ ಇದ್ದರೆ ಯಾರೂ ತಡೆಯಲಾರರು" ಎಂದು ಸಮಚಿತ್ತದಿಂದ ತಮ್ಮ ಮಾರ್ಗ ಮುಂದುವರಿಸಿದರು.</div>`
+  },
+  {
+    num: 32,
+    title: "ಅನ್ನ ಸಂತರ್ಪಣ ಮತ್ತು ದಾಸೋಹ",
+    titleEn: "Food Service and Dasohha",
+    content: `<p>ಸಿದ್ಧರೂಢ ಮಠದಲ್ಲಿ ಪ್ರತಿದಿನ ಅನ್ನ ಸಂತರ್ಪಣ ನಡೆಯುತ್ತಿತ್ತು. ದಾಸೋಹ ಎಂಬ ಲಿಂಗಾಯತ ಪರಂಪರೆಯ ಸೇವಾ ತತ್ವ ಮಠದ ಆಧಾರ ಸ್ತಂಭ.</p>
+    <div class="shloka">ಕಾಯಕ ಮಾಡು ಸ್ವಯಂ ಅನ್ನ ಗಳಿಸು |<br>ದಾಸೋಹ ಮಾಡಿ ಶಿವ ಕೃಪೆ ಸಂಪಾದಿಸು ||</div>
+    <p>ಮಠಕ್ಕೆ ಬಂದ ಯಾವ ಭಕ್ತರೂ ಹಸಿದು ಹೋಗಬಾರದು ಎಂಬ ನಿಯಮ ಸ್ವಾಮಿಗಳದ್ದಾಗಿತ್ತು. ಅನ್ನ ಶಿವನ ಪ್ರಸಾದ, ಅದನ್ನು ಹಂಚುವುದು ಶಿವ ಸೇವೆ ಎಂದು ನಂಬಿ ಮಠ ನಡೆಸಿದರು.</p>
+    <p>ಮಠದ ಅಡಿಗೆ ತಯಾರಾದಾಗ ಸ್ವಾಮಿಗಳು ಮೊದಲ ತುತ್ತು ತೆಗೆದು ಶಿವನಿಗೆ ಅರ್ಪಿಸಿ, ನಂತರ ಭಕ್ತರಿಗೆ ನೀಡಲು ಹೇಳುತ್ತಿದ್ದರು. ಅವರ ಉಪಸ್ಥಿತಿಯಲ್ಲಿ ಊಟ ಮಾಡಿದ ಭಕ್ತರು ಅದನ್ನು ಮಹಾ ಪ್ರಸಾದ ಎಂದು ಭಾವಿಸಿದರು.</p>`
+  },
+  {
+    num: 33,
+    title: "ಸ್ವಾಮಿಗಳ ಸ್ವಾಸ್ಥ್ಯ ಮತ್ತು ವೃದ್ಧಾಪ್ಯ",
+    titleEn: "Health and Old Age of the Swami",
+    content: `<p>ಅತ್ಯಂತ ಕಠೋರ ಸಾಧನೆ ಮತ್ತು ಅಲ್ಪ ಆಹಾರ ನಡೆಸಿದ ಸ್ವಾಮಿಗಳ ದೇಹ ಕ್ರಮೇಣ ವಯಸ್ಸಿನ ಕುರುಹು ತೋರಿಸಿತು. ಆದರೂ ಮನಸ್ಸಿನ ಚೈತನ್ಯ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ತೇಜಸ್ಸು ಶೇಷ ಜೀವನ ಪರ್ಯಂತ ಕಾಯ್ದಿತ್ತು.</p>
+    <p>ವೃದ್ಧಾಪ್ಯದಲ್ಲೂ ಅವರು ಭಕ್ತರ ಸೇವೆ ಮಾಡಿದರು. ನೋವಿದ್ದರೂ ಅದನ್ನು ಯಾರಿಗೂ ತೋರ್ಪಡಿಸಿಕೊಳ್ಳಲಿಲ್ಲ. ದೇಹದ ಕ್ಷಣಿಕತೆ ಮನಸ್ಸನ್ನು ಸ್ಪರ್ಶಿಸಿರಲಿಲ್ಲ.</p>
+    <div class="highlight-box">ದೇಹ ಕ್ಷಣಿಕ, ಆತ್ಮ ಅಮರ – ಈ ತತ್ವ ಸ್ವಾಮಿಗಳ ಜೀವನ ನಡೆಯಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ ಕಾಣಿಸಿಕೊಂಡಿತ್ತು.</div>`
+  },
+  {
+    num: 34,
+    title: "ಅಂತಿಮ ಕಾಲದ ಬೋಧನೆ",
+    titleEn: "Final Teachings",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ತಮ್ಮ ಅಂತ್ಯ ಕಾಲ ಸಮೀಪಿಸಿದ ಎಂಬ ಅರಿವು ಮೊದಲೇ ಇದ್ದಂತಿತ್ತು. ಅಂತಿಮ ದಿನಗಳಲ್ಲಿ ಅವರ ಬೋಧನೆ ಹೆಚ್ಚು ಆಳವಾಗಿ ಮತ್ತು ಆಂತರಿಕ ಸ್ವರೂಪದ್ದಾಗಿ ಪರಿಣಮಿಸಿತ್ತು.</p>
+    <div class="shloka">ಮರಣ ಭಯ ಪಡಬೇಡ ಅರಿ ಶಿವ ಸ್ವರೂಪ |<br>ಮೃತ್ಯು ಮಹೋತ್ಸವ ದೇಹ ತ್ಯಾಗ ಮಾತ್ರ ||</div>
+    <p>ಶಿಷ್ಯರಿಗೆ ಕಡೆಯ ಸಂದೇಶ: "ಎಲ್ಲರನ್ನು ಶಿವ ಸ್ವರೂಪ ಎಂದು ಭಾವಿಸಿ. ಸೇವೆ ಮಾಡಿ. ಜ್ಞಾನ ಹಂಚಿ. ನನ್ನ ನಂತರ ನಾನು ಇಲ್ಲಿಯೇ ಇರುತ್ತೇನೆ – ಈ ಮಠದಲ್ಲಿ, ಭಕ್ತರ ಹೃದಯದಲ್ಲಿ."</p>`
+  },
+  {
+    num: 35,
+    title: "ಮಹಾ ಸಮಾಧಿ",
+    titleEn: "Mahasamadhi",
+    content: `<p>ಕ್ರಿ.ಶ. ೧೯೨೯ ರ ಆಗಸ್ಟ್ ೨೧ ರಂದು, ಸ್ರಾವಣ ಶುದ್ಧ ಸಪ್ತಮಿ ದಿನ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಮಹಾ ಸಮಾಧಿ ತೆಗೆದರು. ೯೩ ವರ್ಷ ಸಮಾಜ ಸೇವೆ ಮಾಡಿ, ಜ್ಞಾನ ಹಂಚಿ, ಸಾವಿರಾರು ಭಕ್ತರ ಜೀವನ ಬದಲಿಸಿ ಅವರು ಶಿವ ಪಾದ ಸೇರಿದರು.</p>
+    <div class="shloka">ಓಂ ಶ್ರೀ ಸಿದ್ಧರೂಢ ಮಹಾರಾಜ ಶಿವಯೋಗ ಸಮಾಧಿ |<br>ಜಯ ಸಿದ್ಧ ಗುರು ಮಹಾರಾಜ್ ಕಿ ಜಯ ||</div>
+    <p>ಮಹಾ ಸಮಾಧಿ ಸಮಯ ಭಕ್ತರ ಕಣ್ಣಲ್ಲಿ ನೀರು ತುಂಬಿತ್ತು. ಆದರೆ ಸ್ವಾಮಿಗಳ ಮುಖದಲ್ಲಿ ಅಸಾಧಾರಣ ಶಾಂತಿ ಮತ್ತು ಮಂದ ಸ್ಮಿತ ಇತ್ತು. ಅವರ ಶ್ರೀ ಮುಖ ದಿವ್ಯ ತೇಜಸ್ಸಿನಿಂದ ಹೊಳೆಯುತ್ತಿತ್ತು.</p>
+    <p>ಹುಬ್ಬಳ್ಳಿಯ ಮಠದಲ್ಲಿ ಅವರ ಶಿವಯೋಗ ಸಮಾಧಿ ನಿರ್ಮಿಸಲಾಯಿತು. ಇಂದಿಗೂ ಅಲ್ಲಿ ಅವರ ದಿವ್ಯ ಉಪಸ್ಥಿತಿ ಅನುಭವಿಸಬಹುದು ಎಂದು ಭಕ್ತರು ನಂಬಿದ್ದಾರೆ.</p>`
+  },
+  {
+    num: 36,
+    title: "ಸ್ವಾಮಿಗಳ ಸಂದೇಶ – ಇಂದಿಗೂ ಪ್ರಸ್ತುತ",
+    titleEn: "Swami's Message - Relevant Today",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಸಂದೇಶ ಶತಮಾನ ಕಳೆದರೂ ಇಂದಿಗೂ ತಾಜಾ ಮತ್ತು ಪ್ರಸ್ತುತ. ಜಾತಿ ಭೇದ, ಮೂಢ ನಂಬಿಕೆ, ಅಸ್ಪೃಶ್ಯತೆ – ಇಂದಿಗೂ ಸಮಾಜವನ್ನು ಕಾಡುವ ಸಮಸ್ಯೆಗಳಿಗೆ ಅವರ ಬೋಧನೆ ಪರಿಹಾರ ಮಾರ್ಗ.</p>
+    <div class="highlight-box">ದೇವರನ್ನು ಹೊರಗೆ ಹುಡುಕಬೇಡ, ಒಳಗೆ ನೋಡು. ಮಾನವ ಸೇವೆಯೇ ಮಾಧವ ಸೇವೆ. ಎಲ್ಲರಲ್ಲೂ ದೇವರನ್ನು ಕಾಣು – ಸ್ವಾಮಿಗಳ ಮೂರು ಮಂತ್ರಗಳು.</div>
+    <p>ಪ್ರತಿ ಮನುಷ್ಯ ಒಬ್ಬ ಸಂಭಾವ್ಯ ಸಂತ. ಸಾಧನೆ ಮಾಡಿದರೆ ಎಲ್ಲರೂ ಉನ್ನತ ಮಟ್ಟ ತಲುಪಬಹುದು ಎಂಬ ಅವರ ನಂಬಿಕೆ ಮನುಷ್ಯ ಜಾತಿಯ ಬಗ್ಗೆ ಅಪಾರ ಭರವಸೆ ತೋರಿಸುತ್ತದೆ.</p>`
+  },
+  {
+    num: 37,
+    title: "ಮಠದ ಸೇವಾ ಕಾರ್ಯಗಳ ಮುಂದುವರಿಕೆ",
+    titleEn: "Continuation of Math's Service",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಮಹಾ ಸಮಾಧಿ ನಂತರ ಅವರ ಶಿಷ್ಯರು ಮಠದ ಕಾರ್ಯ ಮುಂದುವರಿಸಿದರು. ಇಂದು ಭಾರತ ಮತ್ತು ವಿದೇಶಗಳಲ್ಲಿ ೩೦೦೦ ಕ್ಕೂ ಹೆಚ್ಚು ಶಾಖಾ ಮಠಗಳಿವೆ.</p>
+    <p>ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು, ಆಸ್ಪತ್ರೆಗಳು, ಅನಾಥಾಲಯಗಳು, ಮಹಿಳಾ ಸ್ವ ಸಹಾಯ ಗುಂಪುಗಳು – ಮಠದ ಸೇವಾ ಪ್ರಾರ್ಥ ಬೆಳೆದಿದೆ. ಸ್ವಾಮಿಗಳ ಕನಸಿನ ಸಮಾಜ ಸೇವೆ ಇಂದು ವ್ಯಾಪಕ ರೂಪ ತಾಳಿದೆ.</p>
+    <div class="shloka">ಶ್ರೀ ಸಿದ್ಧ ಗುರು ಮಠ ಬೆಳಗುತ್ತಿದೆ |<br>ಜ್ಞಾನ ಭಕ್ತಿ ಸೇವೆಯ ತ್ರಿವೇಣಿ ಹರಿಯುತ್ತಿದೆ ||</div>`
+  },
+  {
+    num: 38,
+    title: "ಹುಬ್ಬಳ್ಳಿ ಮಠ – ಇತಿಹಾಸ ಮತ್ತು ವಾಸ್ತು",
+    titleEn: "Hubballi Math - History and Architecture",
+    content: `<p>ಹುಬ್ಬಳ್ಳಿಯ ಹಳೆ ಊರಿನಲ್ಲಿ ಶ್ರೀ ಸಿದ್ಧರೂಢ ಮಠ ಒಂದು ಐತಿಹಾಸಿಕ ಧಾರ್ಮಿಕ ಕೇಂದ್ರ. ಮಠದ ಮೂಲ ಕಟ್ಟಡ ಸ್ವಾಮಿಗಳ ಕಾಲದ್ದು. ಕ್ರಮೇಣ ಮಠ ವಿಸ್ತಾರಗೊಂಡಿದೆ.</p>
+    <p>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಶಿವಯೋಗ ಸಮಾಧಿ ಮಠದ ಮಧ್ಯಭಾಗದಲ್ಲಿದೆ. ಅದಕ್ಕೆ ಸ್ವಾಮಿಗಳ ಕಾಲದ ಶಿಲಾ ಮೂರ್ತಿ ಮತ್ತು ಚಿತ್ರಪಟಗಳಿವೆ. ಭಕ್ತರಿಗೆ ಇದು ಅತ್ಯಂತ ಪವಿತ್ರ ಸ್ಥಳ.</p>
+    <div class="highlight-box">ಮಠಕ್ಕೆ ಬಂದ ಭಕ್ತರು ಇಂದಿಗೂ ಸ್ವಾಮಿಗಳ ದಿವ್ಯ ಉಪಸ್ಥಿತಿ ಅನುಭವಿಸುತ್ತಾರೆ ಎಂದು ಹೇಳುತ್ತಾರೆ.</div>`
+  },
+  {
+    num: 39,
+    title: "ಭಕ್ತ ಕವಿಗಳ ಸ್ತೋತ್ರಗಳು",
+    titleEn: "Devotional Poems and Hymns",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಮಹಿಮೆ ಹಾಡಿ ಅನೇಕ ಕವಿಗಳು ಸ್ತೋತ್ರಗಳು ರಚಿಸಿದ್ದಾರೆ. ಈ ಸ್ತೋತ್ರಗಳು ಮಠದಲ್ಲಿ ನಿತ್ಯ ಪಾರಾಯಣ ಮಾಡಲಾಗುತ್ತದೆ.</p>
+    <div class="shloka">ಶ್ರೀ ಸಿದ್ಧ ಗುರು ಮಹಾ ಮಹಿಮ |<br>ಭಕ್ತ ಮಂದಾರ ಜಗ ತ್ರಾಣ ||<br>ಅಜ್ಞಾನ ತಿಮಿರ ಭಾಸ್ಕರ |<br>ಜ್ಞಾನ ಪ್ರದಾತ ಗುರು ಸ್ಮರಣ ||</div>
+    <p>ಕನ್ನಡ, ತೆಲುಗು, ಮರಾಠಿ, ಹಿಂದಿ ಭಾಷೆಗಳಲ್ಲಿ ಸ್ವಾಮಿಗಳ ಮಹಿಮೆ ಹಾಡಿದ ಭಕ್ತ ಕವಿಗಳಿದ್ದಾರೆ. ಸ್ಥಾನೀಯ ಭಕ್ತ ಕವಿಗಳ ಅನೇಕ ರಚನೆಗಳು ಇಂದಿಗೂ ಮಠದ ಭಜನ ಮಂಡಲಿಗಳಲ್ಲಿ ಹಾಡಲ್ಪಡುತ್ತವೆ.</p>`
+  },
+  {
+    num: 40,
+    title: "ಸ್ವಾಮಿಗಳ ಬೋಧನೆ – ಸ್ತ್ರೀ ಶಕ್ತಿ",
+    titleEn: "Teachings on Women's Power",
+    content: `<p>ಮಹಿಳೆಯರ ಬಗ್ಗೆ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಧೋರಣೆ ಅತ್ಯಂತ ಪ್ರಗತಿಪರ ಮತ್ತು ಗೌರವಪೂರ್ಣ. ಸ್ತ್ರೀ ಶಕ್ತಿ ಸ್ವರೂಪ, ಮಾತೃ ದೇವತೆ ಸ್ವರೂಪ ಎಂದು ಅವರು ಪ್ರತಿಪಾದಿಸಿದರು.</p>
+    <div class="shloka">ಯತ್ರ ನಾರ್ಯಸ್ತು ಪೂಜ್ಯಂತೇ ರಮಂತೇ ತತ್ರ ದೇವತಾ |<br>ಯತ್ರ ತಾಸ್ತು ನ ಪೂಜ್ಯಂತೇ ಸರ್ವಾಸ್ತತ್ರ ಫಲಾಃ ಕ್ರಿಯಾಃ ||</div>
+    <p>ಮನೆಯ ಸ್ತ್ರೀಯ ಗೌರವ ಮಾಡಿದರೆ ಆ ಮನೆಯಲ್ಲಿ ಲಕ್ಷ್ಮಿ ನೆಲೆಸುತ್ತಾಳೆ ಎಂದು ಅವರ ನಂಬಿಕೆ. ಮಹಿಳಾ ಭಕ್ತರಿಗೆ ಅವರು ಆಧ್ಯಾತ್ಮಿಕ ದೀಕ್ಷೆ ನೀಡಿ ಸಾಧನ ಮಾರ್ಗ ತೋರಿದರು. ಆ ಕಾಲಕ್ಕೆ ಇದು ಕ್ರಾಂತಿಕಾರಿ ನಡೆ.</p>`
+  },
+  {
+    num: 41,
+    title: "ಸ್ವಾಮಿಗಳ ಪ್ರಸಂಗ – ವಿನೋದ ಮತ್ತು ಜ್ಞಾನ",
+    titleEn: "Anecdotes - Humor and Wisdom",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳು ಕೇವಲ ಗಂಭೀರ ತತ್ವಜ್ಞಾನಿ ಮಾತ್ರ ಆಗಿರಲಿಲ್ಲ. ವಿನೋದ ಪ್ರಿಯ ಮತ್ತು ಮಕ್ಕಳ ಮನಸ್ಸಿನ ಸಂತ ಅವರಾಗಿದ್ದರು. ಅವರ ಅನೇಕ ಮಜೇದಾರ ಘಟನೆಗಳು ಚರಿತ್ರೆಯಲ್ಲಿ ದಾಖಲಾಗಿವೆ.</p>
+    <p>ಒಮ್ಮೆ ಒಬ್ಬ ಶ್ರೀಮಂತ ಭಕ್ತ ತನ್ನ ಹೊಸ ಬಂಗಾರ ಒಡವೆ ತೋರಿಸಲು ಬಂದ. ಸ್ವಾಮಿಗಳು ನೋಡಿ "ಒಳ್ಳೆಯದು, ನಾಳೆ ಅದನ್ನು ಮಳೆಯ ನೀರಿನಲ್ಲಿ ತೊಳೆ" ಎಂದರು. ಭಕ್ತ ತೊಳೆದ. ಮರುದಿನ ಬಂದು "ಯಾಕೆ ತೊಳೆಸಿದಿರಿ?" ಎಂದ. "ಬಂಗಾರ ಬಿಳುಪು ಆಗಿ ನಿನ್ನ ಅಹಂಕಾರ ಮಾಸಿತೇ ನೋಡಲು" ಎಂದು ನಕ್ಕರು.</p>
+    <div class="highlight-box">ಸ್ವಾಮಿಗಳ ವಿನೋದ ಕೇವಲ ನಗಿಸಲು ಇರಲಿಲ್ಲ, ಅದರಲ್ಲಿ ಯಾವಾಗಲೂ ಒಂದು ಆಳವಾದ ಸಂದೇಶ ಇರುತ್ತಿತ್ತು.</div>`
+  },
+  {
+    num: 42,
+    title: "ಪ್ರಮುಖ ಶಿಷ್ಯರ ಸಾಧನೆ",
+    titleEn: "Achievements of Notable Disciples",
+    content: `<p>ಸ್ವಾಮಿಗಳ ಶಿಷ್ಯ ಪರಂಪರೆ ಅನೇಕ ಮಹಾ ಸಾಧಕರನ್ನು ಹೊಂದಿದೆ. ಶ್ರೀ ಗುರುನಾಥರೂಢ ಸ್ವಾಮಿ ಮಹಾರಾಜ್ ಅವರು ಮಠದ ಕಾರ್ಯ ಮುಂದುವರಿಸಿದರು. ಅವರ ಶಿಷ್ಯ ಪರಂಪರೆ ಇಂದಿಗೂ ಮಠ ನಡೆಸುತ್ತಿದೆ.</p>
+    <p>ಕಬೀರದಾಸ ಸ್ವಾಮಿ ಮಹಾರಾಜ್, ಶ್ರೀ ನಾಗಭೂಷಣ ಸ್ವಾಮಿ, ಶ್ರೀ ಮುಪ್ಪಿನಾರ್ಯ ಸ್ವಾಮಿ – ಇವರೆಲ್ಲ ವಿವಿಧ ಪ್ರಾಂತಗಳಲ್ಲಿ ಗುರು ಸಂದೇಶ ಹರಡಿದರು.</p>
+    <div class="shloka">ಗುರು ದೀಪ ಬೆಳಗಿದ ಜ್ಯೋತಿ |<br>ಶಿಷ್ಯರ ಮೂಲಕ ಜಗ ಬೆಳಗುತ್ತಿದೆ ||</div>`
+  },
+  {
+    num: 43,
+    title: "ಮಠದ ವಾರ್ಷಿಕ ಉತ್ಸವಗಳು",
+    titleEn: "Annual Festivals of the Math",
+    content: `<p>ಸಿದ್ಧರೂಢ ಮಠದಲ್ಲಿ ಅನೇಕ ವಾರ್ಷಿಕ ಉತ್ಸವಗಳು ನಡೆಯುತ್ತವೆ. ಸ್ವಾಮಿಗಳ ಜನ್ಮ ಮಹೋತ್ಸವ, ಮಹಾ ಸಮಾಧಿ ವಾರ್ಷಿಕ, ಶಿವರಾತ್ರಿ ಮಹೋತ್ಸವ – ಇವು ಪ್ರಮುಖ ಉತ್ಸವಗಳು.</p>
+    <p>ಈ ಸಮಯದಲ್ಲಿ ದೇಶದ ಮೂಲೆ ಮೂಲೆಯಿಂದ ಲಕ್ಷಾಂತರ ಭಕ್ತರು ಬರುತ್ತಾರೆ. ಅನ್ನ ಸಂತರ್ಪಣ, ಪ್ರವಚನ, ಭಜನ, ಪೂಜೆ ನಡೆಯುತ್ತದೆ. ಇಡೀ ಹುಬ್ಬಳ್ಳಿ ಪಟ್ಟಣ ಆ ಸಮಯದಲ್ಲಿ ಉತ್ಸಾಹದ ಅಲೆಯಲ್ಲಿ ಮೀಯುತ್ತದೆ.</p>
+    <div class="highlight-box">ಜನ್ಮ ಮಹೋತ್ಸವ ದಿನ ಸ್ವಾಮಿಗಳ ಜೀವನ ಸಂದೇಶ ನೆನಪಿಸಿ ಅದರಂತೆ ಬದುಕಲು ಸಂಕಲ್ಪ ಮಾಡಿ ಎಂದು ಮಠ ಕರೆ ನೀಡುತ್ತದೆ.</div>`
+  },
+  {
+    num: 44,
+    title: "ಸಾಹಿತ್ಯ ಮತ್ತು ಗ್ರಂಥ ರಚನೆ",
+    titleEn: "Literature and Books",
+    content: `<p>ಸಿದ್ಧರೂಢ ಮಠ ಮತ್ತು ಅವರ ಭಕ್ತರು ಸ್ವಾಮಿಗಳ ಚರಿತ್ರೆ ಮತ್ತು ಬೋಧನೆ ಕುರಿತು ಅನೇಕ ಗ್ರಂಥ ರಚಿಸಿದ್ದಾರೆ. "ಸಿದ್ಧರೂಢ ಚರಿತ್ರ" ಶಿವದಾಸ ರಚಿತ ಅತ್ಯಂತ ಮಹತ್ವದ ಗ್ರಂಥ.</p>
+    <div class="shloka">ಶ್ರೀ ಸಿದ್ಧರೂಢ ಚರಿತಾಮೃತ ಓದಿ |<br>ಹೃದಯ ಶುದ್ಧ ಮಾಡಿ ಮೋಕ್ಷ ಸಾಧಿಸಿ ||</div>
+    <p>ಕನ್ನಡ, ತೆಲುಗು, ಮರಾಠಿ ಮತ್ತು ಹಿಂದಿ ಭಾಷೆಗಳಲ್ಲಿ ಸ್ವಾಮಿಗಳ ಚರಿತ್ರೆ ಪ್ರಕಟಗೊಂಡಿದೆ. ಆಚಾರ್ಯ ಶ್ರೀ ಎಕ್ಕಿರಾಲ ಭಾರದ್ವಾಜ ರಚಿಸಿದ ತೆಲುಗು ಚರಿತ್ರೆ ಅತ್ಯಂತ ಜನಪ್ರಿಯ.</p>`
+  },
+  {
+    num: 45,
+    title: "ಅಂತರ್ಜಾತೀಯ ಶಿಷ್ಯ ಪರಂಪರೆ",
+    titleEn: "Inter-caste Disciple Tradition",
+    content: `<p>ಸಿದ್ಧರೂಢ ಮಠದ ಶಿಷ್ಯ ಪರಂಪರೆ ಎಲ್ಲ ಜಾತಿ ಧರ್ಮಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ಹಿಂದೂ, ಮುಸ್ಲಿಂ, ಕ್ರಿಶ್ಚಿಯನ್ – ಎಲ್ಲ ಧರ್ಮಗಳ ಜನರು ಸ್ವಾಮಿಗಳ ಭಕ್ತರಾದರು.</p>
+    <p>ಇದು ಸ್ವಾಮಿಗಳ ಬೋಧನೆ ಎಷ್ಟು ವ್ಯಾಪಕ ಮತ್ತು ಸರ್ವ ಒಳಗೊಳ್ಳುವ ಸ್ವಭಾವದ್ದು ಎಂದು ತೋರಿಸುತ್ತದೆ. ಮತ ಧರ್ಮ ಜಾತಿ ಭೇದ ಇಲ್ಲದೆ ಆಧ್ಯಾತ್ಮಿಕ ಜ್ಞಾನ ಹರಡಿದರು.</p>
+    <div class="highlight-box">ಒಂದೇ ದೇವರು, ಅನೇಕ ಹೆಸರುಗಳು. ಒಂದೇ ಸತ್ಯ, ಅನೇಕ ಮಾರ್ಗಗಳು – ಸ್ವಾಮಿಗಳ ಸಾರ್ವಭೌಮ ಸಂದೇಶ.</div>`
+  },
+  {
+    num: 46,
+    title: "ಕರ್ನಾಟಕ ಸಂತ ಪರಂಪರೆ ಮತ್ತು ಸ್ವಾಮಿಗಳ ಸ್ಥಾನ",
+    titleEn: "Karnataka Saint Tradition and Swami's Place",
+    content: `<p>ಕರ್ನಾಟಕದ ಶ್ರೇಷ್ಠ ಸಂತ ಪರಂಪರೆಯಲ್ಲಿ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಸ್ಥಾನ ಅತ್ಯಂತ ಮಹತ್ವದ್ದು. ಬಸವಣ್ಣ, ಅಕ್ಕ ಮಹಾದೇವಿ, ನಿಜಗುಣ ಶಿವಯೋಗಿ, ಕುಮಾರ ವ್ಯಾಸ – ಈ ಸಂತ ಪರಂಪರೆಯ ಆಧುನಿಕ ಮಣಿ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ.</p>
+    <div class="shloka">ಬಸವ ಅಕ್ಕ ಅಲ್ಲಮ ಸಂತ ಪರಂಪರೆ |<br>ಸಿದ್ಧರೂಢ ಅದರ ಆಧುನಿಕ ಸ್ವರೂಪ ||</div>
+    <p>ಅವರ ಜೀವನ ಮತ್ತು ಬೋಧನೆ ಮಧ್ಯಕಾಲೀನ ಕನ್ನಡ ಸಂತ ಸಾಹಿತ್ಯದ ಮುಂದುವರಿಕೆ. ಶಿವ ಜ್ಞಾನ, ಅದ್ವೈತ ದರ್ಶನ ಮತ್ತು ಸಮಾಜ ಸೇವೆ – ಈ ತ್ರಿವೇಣಿ ಅವರ ಜೀವನ ಸಂದೇಶ.</p>`
+  },
+  {
+    num: 47,
+    title: "ಆಧ್ಯಾತ್ಮಿಕ ಅನುಭವ – ಭಕ್ತರ ಸಾಕ್ಷ್ಯ",
+    titleEn: "Spiritual Experiences - Devotees' Testimonies",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ಕಾಲ ಮತ್ತು ನಂತರ ಅನೇಕ ಭಕ್ತರು ಅಸಾಧಾರಣ ಆಧ್ಯಾತ್ಮಿಕ ಅನುಭವ ದಾಖಲಿಸಿದ್ದಾರೆ. ಕನಸಿನಲ್ಲಿ ದರ್ಶನ, ಧ್ಯಾನ ಕಾಲದಲ್ಲಿ ಮಾರ್ಗದರ್ಶನ – ಇಂತಹ ಅನೇಕ ಅನುಭವಗಳು ದಾಖಲಾಗಿವೆ.</p>
+    <p>ಒಬ್ಬ ಭಕ್ತ ಬಿಟ್ಟ ಊರಿನಲ್ಲಿ ಇದ್ದಾಗ ಸಂಕಟದಲ್ಲಿ ಸ್ವಾಮಿಗಳನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ನೆನೆಸಿದ. ಅದ್ಭುತ ರೀತಿಯಲ್ಲಿ ಸಮಸ್ಯೆ ನಿಂತಿತು. ಅನೇಕ ಭಕ್ತರ ಈ ರೀತಿ ಅನುಭವ ದಾಖಲಿಸಿ "ಭಕ್ತ ಮಾಲೆ" ಗ್ರಂಥ ರಚಿಸಲಾಗಿದೆ.</p>
+    <div class="shloka">ಭಾವ ಶುದ್ಧ ಇದ್ದರೆ ಗುರು ಸಾಕ್ಷಾತ್ |<br>ದೂರ ಇದ್ದರೂ ಹತ್ತಿರ ಇರ್ತಾನೆ ||</div>`
+  },
+  {
+    num: 48,
+    title: "ಸ್ವಾಮಿಗಳ ಜ್ಞಾನ ಔತಣ",
+    titleEn: "Knowledge Feast of the Swami",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಪ್ರವಚನ ಸಭೆಗಳು ಜ್ಞಾನ ಔತಣ ಸ್ವರೂಪದ್ದಾಗಿದ್ದವು. ಹಲವಾರು ದಿನ ನಡೆಯುವ ಸಭೆಗಳಲ್ಲಿ ಉಪನಿಷತ್ ವ್ಯಾಖ್ಯಾನ, ಭಗವದ್ಗೀತೆ ಮತ್ತು ಶಿವಯೋಗ ಸಾಧನ ಕ್ರಮ ಬೋಧನೆ ನಡೆಯುತ್ತಿತ್ತು.</p>
+    <p>ಪಂಡಿತರು, ರೈತರು, ಕಾರ್ಮಿಕರು, ಮಹಿಳೆಯರು – ಎಲ್ಲರೂ ಒಟ್ಟಿಗೆ ಕುಳಿತು ಜ್ಞಾನ ಶ್ರವಣ ಮಾಡುತ್ತಿದ್ದರು. ಇದು ಅವರ ಕಾಲಕ್ಕೆ ಮಹಾ ಕ್ರಾಂತಿ.</p>
+    <div class="highlight-box">ಜ್ಞಾನ ಕೊಟ್ಟಷ್ಟೂ ಹೆಚ್ಚಾಗುತ್ತದೆ, ಅದನ್ನು ತಡೆದು ಇಟ್ಟರೆ ಕಡಿಮೆ ಆಗುತ್ತದೆ – ಸ್ವಾಮಿಗಳ ಜ್ಞಾನ ಪ್ರಸಾರ ತತ್ವ.</div>`
+  },
+  {
+    num: 49,
+    title: "ಸ್ವಾಮಿಗಳ ಕನ್ನಡ ನಾಡಿನ ಪ್ರೀತಿ",
+    titleEn: "Swami's Love for Kannada Land",
+    content: `<p>ಕರ್ನಾಟಕ ಮತ್ತು ಕನ್ನಡ ನಾಡಿನ ಬಗ್ಗೆ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳಿಗೆ ಅಪಾರ ಪ್ರೀತಿ ಇತ್ತು. ಸಂಸ್ಕೃತ ಗ್ರಂಥಗಳ ಜ್ಞಾನ ಸಾಮಾನ್ಯ ಕನ್ನಡಿಗರಿಗೆ ತಲುಪಿಸಲು ಅವರು ಕನ್ನಡ ಭಾಷೆಯನ್ನು ಬಳಸಿದರು.</p>
+    <div class="shloka">ಕನ್ನಡ ನಾಡು ಶಿವ ಸಂತರ ನಾಡು |<br>ಈ ನಾಡ ಸೇವೆ ಶಿವ ಸೇವೆ ಎಂದು ಸ್ವಾಮಿ ನುಡಿ ||</div>
+    <p>ಕರ್ನಾಟಕದ ಮೂಲ ಮೂಲೆಗಳಿಗೆ ಯಾತ್ರೆ ಮಾಡಿ ಅಲ್ಲಿನ ಶಿವ ದೇವಸ್ಥಾನಗಳ ದರ್ಶನ, ಅಲ್ಲಿನ ಜನರ ಸೇವೆ ಮಾಡಿದರು. ಕನ್ನಡ ಸಂತ ಪರಂಪರೆಯ ಅಮೂಲ್ಯ ಮಣಿ ಎಂದು ಇಂದಿಗೂ ಸ್ಮರಿಸಲ್ಪಡುತ್ತಾರೆ.</p>`
+  },
+  {
+    num: 50,
+    title: "ಸ್ವಾಮಿ ನಂತರದ ಮಠ ಪ್ರಗತಿ",
+    titleEn: "Math's Progress After Swami",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ನಂತರ ಮಠ ಇನ್ನಷ್ಟು ಬೃಹತ್ ಆಕಾರ ತಾಳಿದೆ. ಭಾರತದ ಎಲ್ಲ ರಾಜ್ಯಗಳಲ್ಲೂ ಶಾಖಾ ಮಠಗಳಿವೆ. ಅಮೆರಿಕ, ಇಂಗ್ಲೆಂಡ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಇತರ ದೇಶಗಳಲ್ಲೂ ಮಠ ಸ್ಥಾಪನೆ ಆಗಿದೆ.</p>
+    <p>ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ, ಮಹಿಳಾ ಸಬಲೀಕರಣ ಮತ್ತು ಪರಿಸರ ಸಂರಕ್ಷಣೆ – ಈ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಮಠ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ. ಸ್ವಾಮಿಗಳ ಸೇವಾ ಸಂಕಲ್ಪ ಇಂದು ಅನೇಕ ರೂಪ ತಾಳಿದೆ.</p>
+    <div class="shloka">ಸ್ವಾಮಿ ಹೋದರೂ ಸ್ವಾಮಿ ಬೋಧನೆ ಉಳಿಯಿತು |<br>ಮಠ ಹರಡಿ ಜ್ಞಾನ ಜ್ಯೋತಿ ಬೆಳಗಿತು ||</div>`
+  },
+  {
+    num: 51,
+    title: "ಸಿದ್ಧರೂಢ ಮತ್ತು ಮಹಾತ್ಮ ಗಾಂಧಿ",
+    titleEn: "Siddharoodha and Mahatma Gandhi",
+    content: `<p>ಮಹಾತ್ಮ ಗಾಂಧಿ ಅವರು ಸಿದ್ಧರೂಢ ಮಠ ಮತ್ತು ಅವರ ಸೇವಾ ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಅತ್ಯಂತ ಗೌರವ ಹೊಂದಿದ್ದರು. ಸ್ವಾಮಿಗಳ ಅಸ್ಪೃಶ್ಯತೆ ನಿರಾಕರಣ ಮತ್ತು ಸಮಾನ ಭೋಜನ ಕಾರ್ಯಕ್ರಮ ಗಾಂಧಿ ಆದರ್ಶಗಳಿಗೆ ಹತ್ತಿರ ಇದ್ದವು.</p>
+    <p>ಗಾಂಧಿ ಮತ್ತು ಸ್ವಾಮಿಗಳ ಭೇಟಿ ಭಾರತ ಧಾರ್ಮಿಕ ರಾಜಕೀಯ ಇತಿಹಾಸದ ಒಂದು ಮಹತ್ವದ ಅಧ್ಯಾಯ.</p>
+    <div class="highlight-box">ಆಧ್ಯಾತ್ಮ ಮತ್ತು ರಾಜಕೀಯ ಚಳವಳಿ ಒಟ್ಟಾಗಿ ನಡೆದ ಭಾರತ ಇತಿಹಾಸದ ಮಹತ್ವದ ಸಂಧಿ ಕಾಲ ೧೯ ನೆ ಶತಮಾನ.</div>`
+  },
+  {
+    num: 52,
+    title: "ಸ್ವಾಮಿಗಳ ಕೊನೆಯ ದಿನಗಳ ಸ್ಮರಣೆ",
+    titleEn: "Memories of Swami's Last Days",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಕೊನೆಯ ದಿನಗಳಲ್ಲಿ ಮಠ ಭಕ್ತರ ನಿರಂತರ ಉಪಸ್ಥಿತಿಯಿಂದ ತುಂಬಿ ತುಳುಕುತ್ತಿತ್ತು. ಸ್ವಾಮಿಗಳ ಅಂತ್ಯ ಕಾಲ ಸಮೀಪ ಎಂದು ಗೊತ್ತಾದ ಮೇಲೆ ಹೆಚ್ಚು ಭಕ್ತರು ಬಂದರು.</p>
+    <div class="shloka">ಮಹಾ ಸಮಾಧಿ ಮಹೋತ್ಸವ |<br>ಆತ್ಮ ಶಿವ ಸ್ವರೂಪ ಸೇರಿದ ಪರ್ವ ||</div>
+    <p>ಅಂತಿಮ ದಿನ ಸ್ವಾಮಿಗಳು ಭಕ್ತರನ್ನು ಆಶೀರ್ವದಿಸಿದರು. "ನಾನು ಯಾವಾಗಲೂ ನಿಮ್ಮ ಜೊತೆ ಇರುತ್ತೇನೆ, ನನ್ನ ನೆನಪು ಮಾಡಿ, ಸೇವೆ ಮಾಡಿ" ಎಂದು ಹೇಳಿ ಓಂ ಎಂದು ಉಚ್ಚರಿಸಿ ಮಹಾ ಸಮಾಧಿ ಹೊಂದಿದರು.</p>`
+  },
+  {
+    num: 53,
+    title: "ಸ್ವಾಮಿಗಳ ಮರಾಠಿ ಮತ್ತು ತೆಲುಗು ಭಕ್ತರು",
+    titleEn: "Marathi and Telugu Devotees",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಪ್ರಭಾವ ಕರ್ನಾಟಕಕ್ಕಷ್ಟೇ ಸೀಮಿತ ಆಗಿರಲಿಲ್ಲ. ಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ಆಂಧ್ರ ಪ್ರದೇಶದ ಅನೇಕ ಭಕ್ತರು ಹುಬ್ಬಳ್ಳಿಗೆ ಬಂದು ಅವರ ಶಿಷ್ಯರಾದರು.</p>
+    <p>ತೆಲುಗು ಭಕ್ತರಲ್ಲಿ ಅನೇಕ ಸ್ವಾಮಿ ಭಕ್ತ ಸಂಘಗಳಿದ್ದವು. ತೆಲಂಗಾಣ ಮತ್ತು ಆಂಧ್ರ ಮಠಗಳಲ್ಲಿ ಸ್ವಾಮಿಗಳ ಚರಿತ್ರೆ ನಿತ್ಯ ಪಾರಾಯಣ ನಡೆಯುತ್ತದೆ.</p>
+    <div class="highlight-box">ಆಚಾರ್ಯ ಶ್ರೀ ಎಕ್ಕಿರಾಲ ಭಾರದ್ವಾಜ ಬರೆದ "ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ ಚರಿತ್ರ" ತೆಲುಗಿನಲ್ಲಿ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಗ್ರಂಥ.</div>`
+  },
+  {
+    num: 54,
+    title: "ಸ್ವಾಮಿಗಳ ತತ್ವ – ಸಾರಸಂಗ್ರಹ",
+    titleEn: "Swami's Philosophy - Summary",
+    content: `<p>ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ತತ್ವ ಸಂಕ್ಷಿಪ್ತ ರೂಪದಲ್ಲಿ ಹೀಗಿದೆ: ದೇವರು ಒಬ್ಬನೇ. ಎಲ್ಲ ಜೀವರಲ್ಲೂ ಆತ್ಮ ಸ್ವರೂಪ ಒಂದೇ. ಜ್ಞಾನ ಮೋಕ್ಷಕ್ಕೆ ಮಾರ್ಗ. ಸೇವೆ ಪೂಜೆ. ಎಲ್ಲರೂ ಸಮಾನ.</p>
+    <div class="shloka">ಸರ್ವ ಜೀವರ ಒಳಗಿಹ ಆತ್ಮ ಒಂದೇ |<br>ಅದನ್ನರಿತ ಜ್ಞಾನಿ ಮೋಕ್ಷ ಪಡೆಯುತ್ತಾನೆ ||<br>ಸೇವೆ ಮಾಡು ಶಿವ ನೆನೆ ಪ್ರೀತಿ ಹಂಚು |<br>ಇದೇ ಸಿದ್ಧ ಗುರು ಬೋಧನೆ ತಿರುಳು ||</div>
+    <p>ಅಷ್ಟ ಆವರಣ ಅನುಸಂಧಾನ, ಪ್ರಾಣ ಲಿಂಗ ಪೂಜೆ, ಕಾಯಕ, ದಾಸೋಹ ಮತ್ತು ಅದ್ವೈತ ಜ್ಞಾನ – ಇವು ಸ್ವಾಮಿಗಳ ಬೋಧನೆಯ ಪಂಚ ಸ್ತಂಭಗಳು.</p>`
+  },
+  {
+    num: 55,
+    title: "ಶ್ರೀ ಸಿದ್ಧರೂಢ ಮಹಿಮೆ ಸ್ತೋತ್ರ",
+    titleEn: "Hymn to Sri Siddharoodha",
+    content: `<p>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಮಹಿಮೆ ಹಾಡಿ ಭಕ್ತ ಕವಿಗಳು ರಚಿಸಿದ ಸ್ತೋತ್ರ ಭಕ್ತರ ಮೆಚ್ಚಿನ ಪ್ರಾರ್ಥನೆ:</p>
+    <div class="shloka">ಓಂ ಶ್ರೀ ಸಿದ್ಧ ಗುರುವೇ ನಮಃ |<br>ಓಂ ಶ್ರೀ ಸಿದ್ಧ ಗುರುವೇ ನಮಃ |<br><br>ಜನ್ಮ ಜನ್ಮದ ಪಾಪ ಕಳೆಯೋ ಸ್ವಾಮಿ |<br>ಭಕ್ತ ಮಂದಾರ ನೀ ಕ್ಷೇಮ ಮಾಡೋ ಸ್ವಾಮಿ ||<br><br>ಹುಬ್ಬಳ್ಳಿಯ ಭೂಮಿ ಪಾವನ ಮಾಡಿ |<br>ಅದ್ವೈತ ಜ್ಞಾನ ಬೆಳಕು ಹರಡಿ ||<br><br>ಶಿವಯೋಗ ಸಮಾಧಿ ಸಿದ್ಧ ಸ್ವರೂಪ |<br>ಭಕ್ತರ ಮೊರೆ ಕೇಳು ಶ್ರೀ ಗುರು ರೂಪ ||<br><br>ಓಂ ಶ್ರೀ ಸಿದ್ಧ ಗುರುವೇ ನಮಃ |<br>ಜಯ ಸಿದ್ಧ ಮಹಾರಾಜ್ ಕಿ ಜಯ ||</div>`
+  },
+  {
+    num: 56,
+    title: "ಉಪಸಂಹಾರ – ಶಾಶ್ವತ ಪ್ರಭೆ",
+    titleEn: "Epilogue - Eternal Light",
+    content: `<p>ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಜೀವನ ಚರಿತ್ರೆ ಒಂದು ಅಮರ ಸಾಧನೆಯ ಕಥೆ. ಬಾಲ್ಯದಲ್ಲಿ ಮನೆ ತ್ಯಾಗ, ಗುರು ಶೋಧ, ದೀಕ್ಷೆ, ದೇಶ ಪರ್ಯಟನ, ಹುಬ್ಬಳ್ಳಿ ನೆಲೆ, ಸಮಾಜ ಸೇವೆ ಮತ್ತು ಮಹಾ ಸಮಾಧಿ – ಇದು ಒಂದು ಮಹಾ ಆತ್ಮದ ಅಸಾಧಾರಣ ಪ್ರಯಾಣ.</p>
+    <div class="shloka">ಸಿದ್ಧರ ಜೋಳಿಗೆ ಜಗಕ್ಕೆಲ್ಲ ಹೋಳಿಗೆ |<br>ಕನ್ನಡದ ಗಾದೆ ಉಳಿಯಿತು ಅಮರವಾಗಿ ||</div>
+    <p>ಸ್ವಾಮಿಗಳ ಸಂದೇಶ ಯುಗಯುಗಗಳ ಕಾಲ ಮಾನವ ಜಾತಿಗೆ ದಾರಿ ಬೆಳಗುತ್ತಿರಲಿ. ಅವರ ಜ್ಞಾನ ಪ್ರಕಾಶ ನಮ್ಮ ಹೃದಯದಲ್ಲಿ ಸದಾ ಉರಿಯಲಿ. ಅವರ ಸೇವಾ ಮಂತ್ರ ನಮ್ಮ ಕಾರ್ಯದಲ್ಲಿ ಮೈ ತಾಳಲಿ.</p>
+    <div class="highlight-box">ಶ್ರೀ ಸಿದ್ಧ ಗುರು ಮಹಾರಾಜ್ ಕಿ ಜಯ! ಸದ್ಗುರು ಸಿದ್ಧರೂಢ ಮಹಾರಾಜ್ ಕಿ ಜಯ!</div>
+    <p>ಈ ಚರಿತ್ರೆ ಓದಿ ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿಗಳ ಆಶೀರ್ವಾದ ಪಡೆಯಿರಿ. ಅವರ ಜ್ಞಾನ ಭಕ್ತಿ ಸೇವಾ ತ್ರಿಪದಿ ನಿಮ್ಮ ಜೀವನದಲ್ಲಿ ಮಂತ್ರ ಆಗಲಿ. ಓಂ ಶ್ರೀ ಸಿದ್ಧ ಗುರವೇ ನಮಃ!</p>`
+  }
+];
+
+// ─── STATE ──────────────────────────────────────────────────────
+let currentChapter = 0;
+let fontSize = 17;
+
+// ─── INIT ────────────────────────────────────────────────────────
+function init() {
+  buildSidebar();
+  buildPages();
+  navigate(0, true);
+}
+
+function buildSidebar() {
+  const list = document.getElementById('chaptersList');
+  chapters.forEach((ch, idx) => {
+    const item = document.createElement('div');
+    item.className = 'chapter-item';
+    item.id = `ch-item-${idx}`;
+    item.innerHTML = `
+      <span class="chapter-num">${ch.num === 0 ? '✦' : String(ch.num).padStart(2,'0')}</span>
+      <span class="chapter-title-sidebar">${ch.title}</span>
+    `;
+    item.onclick = () => navigate(idx - currentChapter);
+    list.appendChild(item);
+  });
+}
+
+function buildPages() {
+  const viewer = document.getElementById('bookViewer');
+  chapters.forEach((ch, idx) => {
+    const page = document.createElement('div');
+    page.className = 'book-page' + (idx === 0 ? ' active' : '');
+    page.id = `page-${idx}`;
+
+    if (ch.isCover) {
+      page.innerHTML = `
+        <div class="cover-page">
+          <div class="cover-om">ॐ</div>
+          <div class="cover-subtitle">Sri • Siddharooda • Swami</div>
+          <div class="cover-title-kn">ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ ಚರಿತ್ರೆ</div>
+          <div class="cover-divider"></div>
+          <div class="cover-info">
+            ೧೮೩೬ – ೧೯೨೯<br>
+            ಸಂಪೂರ್ಣ ಜೀವನ ಚರಿತ್ರೆ<br>
+            ೫೬ ಅಧ್ಯಾಯಗಳಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ
+          </div>
+          <div class="cover-divider"></div>
+          <div class="cover-dates">26 March 1836 → 21 August 1929</div>
+          <div style="font-size:14px;color:rgba(253,246,227,0.5);margin-top:16px;font-family:'Noto Sans Kannada',sans-serif;">
+            ಹುಬ್ಬಳ್ಳಿ ಶ್ರೀ ಸಿದ್ಧರೂಢ ಮಠ • ಹಾಲ ಕರ್ನಾಟಕ
+          </div>
+          <div class="cover-lotus">❀</div>
+        </div>
+        <div class="page-footer">
+          <span class="page-footer-left">Sri Siddharooda Swamy Charitra</span>
+          <span class="page-footer-center">ಓಂ ನಮಃ ಶಿವಾಯ</span>
+          <span class="page-footer-right">Hubballi Math</span>
+        </div>
+      `;
+    } else {
+      page.innerHTML = `
+        <div class="page-inner">
+          <div class="chapter-header">
+            <span class="chapter-label">ಅಧ್ಯಾಯ ${ch.num}</span>
+            <div class="chapter-title-main">${ch.title}</div>
+            <div class="chapter-title-en">${ch.titleEn}</div>
+          </div>
+          <div class="chapter-body">${ch.content}</div>
+        </div>
+        <div class="page-footer">
+          <span class="page-footer-left">ಅಧ್ಯಾಯ ${ch.num}</span>
+          <span class="page-footer-center">ಶ್ರೀ ಸಿದ್ಧರೂಢ ಸ್ವಾಮಿ ಚರಿತ್ರೆ</span>
+          <span class="page-footer-right">${ch.num} / 56</span>
+        </div>
+      `;
+    }
+
+    viewer.appendChild(page);
+  });
+}
+
+function navigate(delta, init = false) {
+  const newChapter = init ? 0 : Math.max(0, Math.min(chapters.length - 1, currentChapter + delta));
+  if (newChapter === currentChapter && !init) return;
+
+  // Hide old page
+  document.getElementById(`page-${currentChapter}`)?.classList.remove('active');
+  document.getElementById(`ch-item-${currentChapter}`)?.classList.remove('active');
+
+  currentChapter = newChapter;
+
+  // Show new page
+  document.getElementById(`page-${currentChapter}`)?.classList.add('active');
+  document.getElementById(`ch-item-${currentChapter}`)?.classList.add('active');
+
+  // Scroll sidebar item into view
+  const sideItem = document.getElementById(`ch-item-${currentChapter}`);
+  sideItem?.scrollIntoView({ block: 'nearest' });
+
+  // Scroll viewer to top
+  document.getElementById('bookViewer').scrollTop = 0;
+
+  // Update nav
+  const ch = chapters[currentChapter];
+  document.getElementById('currentChapterTitle').textContent = ch.title;
+  document.getElementById('chapterProgress').textContent = ch.num === 0 ? '0 / 56' : `${ch.num} / 56`;
+  document.getElementById('prevBtn').disabled = currentChapter === 0;
+  document.getElementById('nextBtn').disabled = currentChapter === chapters.length - 1;
+
+  // Progress bar
+  const pct = (currentChapter / (chapters.length - 1)) * 100;
+  document.getElementById('progressFill').style.width = pct + '%';
+}
+
+function filterChapters(q) {
+  const lower = q.toLowerCase();
+  chapters.forEach((ch, idx) => {
+    const item = document.getElementById(`ch-item-${idx}`);
+    const match = ch.title.toLowerCase().includes(lower) || (ch.titleEn || '').toLowerCase().includes(lower);
+    item.classList.toggle('hidden', q.length > 0 && !match);
+  });
+}
+
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('collapsed');
+}
+
+function changeFontSize(delta) {
+  fontSize = Math.max(13, Math.min(24, fontSize + delta));
+  document.documentElement.style.setProperty('--body-fs', fontSize + 'px');
+  document.querySelectorAll('.chapter-body').forEach(el => {
+    el.style.fontSize = fontSize + 'px';
+  });
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') navigate(1);
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') navigate(-1);
+});
+
+// Touch swipe
+let touchStartX = 0;
+document.addEventListener('touchstart', e => touchStartX = e.touches[0].clientX);
+document.addEventListener('touchend', e => {
+  const diff = touchStartX - e.changedTouches[0].clientX;
+  if (Math.abs(diff) > 50) navigate(diff > 0 ? 1 : -1);
+});
+
+init();
+</script>
+</body>
+</html>
